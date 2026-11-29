@@ -1,5 +1,435 @@
 [
   {
+    "id": "rssb6a804c6502c0ecc",
+    "category": "Казахстан / Новости",
+    "title": "23:59, 29 Ноября 2026 Спасатели спустили с гор травмированную женщину у Большого Алматинского озера",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/spasateli-spustili-s-gor-travmirovannuyu-zhenshinu-u-bolshogo-almatinskogo-ozera-e4ff9a05",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T18:59:00+00:00"
+  },
+  {
+    "id": "rss56e22bd7c67b88c0",
+    "category": "Казахстан / Новости",
+    "title": "Арабская коалиция объявила о начале военной операции против хуситов в Йемене",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/world_news/arabskaya-koalitsiya-obyyavila-nachale-voennoy-operatsii-614150/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T18:51:51+00:00"
+  },
+  {
+    "id": "rss0ebab344c70af1b1",
+    "category": "Казахстан / Новости",
+    "title": "23:28, 29 Ноября 2026 Жандос Кыдыралиев разгромил немецкого боксера на Кубке президента IBA в Турции",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/zhandos-kidiraliev-razgromil-nemetskogo-boksera-nakubke-prezidenta-iba-vturtsii-638548c8",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T18:28:00+00:00"
+  },
+  {
+    "id": "tg7fe820abbc3be799ee",
+    "category": "Музыка / Рэп",
+    "title": "❤️ Ken Carson со своей дочерью Xolani, которой сегодня исполнилось 2 года",
+    "summary": "❤️ Ken Carson со своей дочерью Xolani, которой сегодня исполнилось 2 года\n🥤QuickNRap",
+    "source": "Quick N Rapp",
+    "url": "https://t.me/quicknrapp/31412",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T18:20:35+00:00"
+  },
+  {
+    "id": "rss62c6544d9077b664",
+    "category": "Казахстан / Новости",
+    "title": "17-летнюю алматинку доставили в полицию после прямого эфира в TikTok",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/17-letnyuyu-almatinku-dostavili-politsiyu-pryamogo-efira-614149/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T17:53:35+00:00"
+  },
+  {
+    "id": "rssfa9e43b3f00ae189",
+    "category": "Казахстан / Новости",
+    "title": "22:53, 29 Ноября 2026 Нетаньяху и Айзенкот не договорились о формировании нового правительства Израиля",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/netanyahu-iayzenkot-nedogovorilis-oformirovanii-novogo-pravitelstva-izrailya-67b52079",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T17:53:00+00:00"
+  },
+  {
+    "id": "rssa45b01baa9d8b8fc",
+    "category": "Казахстан / Новости",
+    "title": "22:35, 29 Ноября 2026 Непогода накроет весь Казахстан 30 ноября",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/sinoptiki-obyavili-shtormovoe-preduprezhdenie-povsemu-kazahstanu-30noyabrya-2b2c5b9c",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T17:35:00+00:00"
+  },
+  {
+    "id": "rss9e93c154720599d3",
+    "category": "Казахстан / Новости",
+    "title": "22:00, 29 Ноября 2026 Захоронение воина эпохи бронзового века нашли в Германии",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/zahoronenie-voina-epohi-bronzovogo-veka-nashli-v-germanii-bbf98d5e",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T17:00:00+00:00"
+  },
+  {
+    "id": "rssf782ad7c3c07a493",
+    "category": "Казахстан / Новости",
+    "title": "Зеленский заявил о готовности к прекращению огня по линии фронта",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/world_news/zelenskiy-zayavil-gotovnosti-prekrascheniyu-ognya-linii-614148/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T16:59:24+00:00"
+  },
+  {
+    "id": "rss50dd81b30c8e45d1",
+    "category": "Казахстан / Новости",
+    "title": "21:47, 29 Ноября 2026 Дипломатическое мастерство высшего уровня — российский политолог о Токаеве",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/diplomaticheskoe-masterstvo-visshego-urovnya-rossiyskiy-politolog-otokaeve-02cd0a76",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T16:47:00+00:00"
+  },
+  {
+    "id": "tgae49b11a0115e26537",
+    "category": "Музыка / Рэп",
+    "title": "💔 Lil Uzi Vert почтил память 10-летней девочки, пропавшей без вести в его родном городе.",
+    "summary": "💔 Lil Uzi Vert почтил память 10-летней девочки, пропавшей без вести в его родном городе.\nМалейшия Алфорд пропала в Филадельфии 26 октября. В начале ноября власти подтвердили её смерть. Приёмной матери Малейшии впоследствии предъявили обвинение в убийстве.\nВчерашний день был не обо мне. И сегодняшний тоже не обо мне. Всё это посвящено тебе, Малейшия.\nЯ позаботился о том, чтобы тебя достойно проводили. Столько людей пришли, потому что любили тебя.\nЯ родился и вырос в Филадельфии. Эта история сильно меня задела. Девочка, я допоздна сидел в соцсетях и очень надеялся, что тебя найдут. В итоге мы те",
+    "source": "Quick N Rapp",
+    "url": "https://t.me/quicknrapp/31408",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T16:40:48+00:00"
+  },
+  {
+    "id": "rssb01e24c17da2e370",
+    "category": "Казахстан / Новости",
+    "title": "21:39, 29 Ноября 2026 Шайдоров и Самоделкина пропустят финал Гран-при ISU в Китае",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/shaydorov-isamodelkina-propustyat-final-gran-pri-isu-vkitae-3f60f935",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T16:39:00+00:00"
+  },
+  {
+    "id": "rss9364d62c610cde96",
+    "category": "Казахстан / Новости",
+    "title": "21:18, 29 Ноября 2026 Восемь детей родились в день выборов в области Жетісу",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/vosem-detey-rodilis-v-den-viborov-v-oblasti-zhetsu-8904dbff",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T16:18:00+00:00"
+  },
+  {
+    "id": "rssde76ebfb69253785",
+    "category": "Казахстан / Новости",
+    "title": "21:05, 29 Ноября 2026 Беспилотный грузовик в Японии проехал по обычным дорогам и сам выехал на магистраль",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/bespilotniy-gruzovik-vyaponii-proehal-poobichnim-dorogam-isam-viehal-namagistral-f8032568",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T16:05:00+00:00"
+  },
+  {
+    "id": "rssab1a602e911cd8cb",
+    "category": "Казахстан / Новости",
+    "title": "Более полумиллиона алматинцев проголосовали на выборах в маслихат",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/polumilliona-almatintsev-progolosovali-vyiborah-maslihat-614146/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T16:03:00+00:00"
+  },
+  {
+    "id": "rss78e87b719851780e",
+    "category": "Казахстан / Новости",
+    "title": "Основатель “китайской Nvidia“ разбогател за день на 5,7 миллиарда долларов",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/world_news/osnovatel-kitayskoy-nvidia-razbogatel-den-57-milliarda-614147/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T16:02:32+00:00"
+  },
+  {
+    "id": "rss9da04aae6afa6589",
+    "category": "Казахстан / Новости",
+    "title": "20:44, 29 Ноября 2026 Казахстанские конькобежцы отличились на этапе юниорского Кубка мира в Канаде",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/kazahstanskie-konkobezhtsi-otlichilis-naetape-yuniorskogo-kubka-mira-vkvebeke-676c6933",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T15:44:00+00:00"
+  },
+  {
+    "id": "rss863cf136bf555c80",
+    "category": "Казахстан / Новости",
+    "title": "20:30, 29 Ноября 2026 Явка на выборах депутатов маслихатов в Казахстане составила 58,55%",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/yavka-na-viborah-deputatov-maslihatov-k-2000-v-kazahstane-sostavila-5855-8996be71",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T15:30:00+00:00"
+  },
+  {
+    "id": "rss11c59d3bc0b273cf",
+    "category": "Казахстан / Новости",
+    "title": "20:29, 29 Ноября 2026 Как работает ситуационный центр столицы: Jibek Joly покажет фильм об Astana Smart City",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/kak-rabotaet-situatsionniy-tsentr-stolitsi-jibek-joly-pokazhet-film-ob-astana-sm-9bd71b59",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T15:29:00+00:00"
+  },
+  {
+    "id": "rss5d5ee4d9b0f9aaef",
+    "category": "Казахстан / Новости",
+    "title": "Непогода придёт в Алматы, Астану и другие города: прогноз на 30 ноября",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/nepogoda-pridt-almatyi-astanu-drugie-goroda-prognoz-30-614145/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T15:26:58+00:00"
+  },
+  {
+    "id": "rss959a1b8c513c4e07",
+    "category": "Казахстан / Новости",
+    "title": "ЦИК озвучил явку на выборах депутатов маслихатов после закрытия участков",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/yavka-tsik-1800-614136/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T15:24:50+00:00"
+  },
+  {
+    "id": "rss983c853f52fd596c",
+    "category": "Казахстан / Новости",
+    "title": "20:17, 29 Ноября 2026 День выборов: как Казахстан голосовал за местную власть",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/den-viborov-kakkazahstan-golosoval-zamestnuyu-vlast-481dc74a",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T15:17:00+00:00"
+  },
+  {
+    "id": "tg4103bcad46f83a21fb",
+    "category": "Музыка / Рэп",
+    "title": "❤️ 2Pac защищал женщин громче всех.",
+    "summary": "❤️ 2Pac защищал женщин громче всех. \nСегодня отмечается День матери. Не забудьте поздравить своих мам! \nВ 1993 году 2Pac выпустил «Keep Ya Head Up» — проникновенную песню о любви, уважении и поддержке женщин. Трек раскрыл эмоциональную сторону рэпера и стал гимном поддержки для многих женщин.\n🥤QuickNRap",
+    "source": "Quick N Rapp",
+    "url": "https://t.me/quicknrapp/31407",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T15:03:06+00:00"
+  },
+  {
+    "id": "rss2918dd8978988030",
+    "category": "Казахстан / Новости",
+    "title": "20:03, 29 Ноября 2026 Жители Мангистауской области проявили активность на выборах: самые запоминающиеся моменты",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/zhiteli-mangistauskoy-oblasti-proyavili-aktivnost-naviborah-samie-zapominayushie-26a4bcaa",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T15:03:00+00:00"
+  },
+  {
+    "id": "rssb6431b6b0955273c",
+    "category": "Казахстан / Новости",
+    "title": "Выборы депутатов маслихатов: голосование в Казахстане завершено",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/vyiboryi-deputatov-maslihatov-golosovanie-kazahstane-614135/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T15:00:29+00:00"
+  },
+  {
+    "id": "rss88cf55de5dc7130f",
+    "category": "Казахстан / Новости",
+    "title": "19:54, 29 Ноября 2026 Будем стараться удивить всех: как Казахстан готовится к чемпионату мира по таеквондо",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/budem-staratsya-udivit-vseh-kakkazahstan-gotovitsya-kchempionatu-mira-potaekvond-0aad3d5a",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T14:54:00+00:00"
+  },
+  {
+    "id": "rss7143bd1496136b36",
+    "category": "Казахстан / Новости",
+    "title": "19:32, 29 Ноября 2026 Правила продажи недвижимости изменятся в Турции с 1 декабря",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/pravila-prodazhi-nedvizhimosti-izmenyatsya-v-turtsii-s-1-dekabrya-f6d3fb25",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T14:32:00+00:00"
+  },
+  {
+    "id": "rss7ada69c87241c886",
+    "category": "Казахстан / Новости",
+    "title": "Часть Астаны останется без света и воды 30 ноября: список адресов",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/chast-astanyi-ostanetsya-sveta-vodyi-30-noyabrya-spisok-614143/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T14:26:14+00:00"
+  },
+  {
+    "id": "rss35904104a5ec2aa3",
+    "category": "Казахстан / Новости",
+    "title": "19:12, 29 Ноября 2026 Казахские народные песни в хоровых обработках прозвучали в «Астана Опера» к 35-летию Независимости",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/kazahskie-narodnie-pesni-vhorovih-obrabotkah-prozvuchali-vastana-opera-k35-letiy-9587777b",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T14:12:00+00:00"
+  },
+  {
+    "id": "rsse4f625a85049705b",
+    "category": "Казахстан / Новости",
+    "title": "19:00, 29 Ноября 2026 Жанибек Алимханулы рассказал о ходе подготовки к титульному бою в новом весе",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/zhanibek-alimhanuli-rasskazal-ohode-podgotovki-ktitulnomu-boyu-vnovom-vese-f17b608c",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T14:00:00+00:00"
+  },
+  {
+    "id": "rssfd2f4e34c15278ac",
+    "category": "Казахстан / Новости",
+    "title": "18:47, 29 Ноября 2026 Мигранта из Сальвадора депортируют из США после выигрыша миллиона долларов в лотерее",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/migranta-iz-salvadora-deportiruyut-iz-ssha-posle-viigrisha-milliona-dollarov-v-l-2523ffe5",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T13:47:00+00:00"
+  },
+  {
+    "id": "rss4caaed587897130f",
+    "category": "Казахстан / Новости",
+    "title": "Гранату взорвали под электромобилем: китайцы показали необычное испытание батареи",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/electromobiles/granatu-vzorvali-elektromobilem-kitaytsyi-pokazali-614142/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T13:39:08+00:00"
+  },
+  {
+    "id": "rssd1da67cc208fe8e5",
+    "category": "Казахстан / Новости",
+    "title": "18:38, 29 Ноября 2026 102-летняя труженица тыла проголосовала на выборах в Петропавловске",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/102-letnyaya-truzhenitsa-tila-progolosovala-na-viborah-v-petropavlovske-a6bc1060",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T13:38:00+00:00"
+  },
+  {
+    "id": "rss757aa9cdf4d01de1",
+    "category": "Казахстан / Новости",
+    "title": "18:35, 29 Ноября 2026 Сайлаубек, Сайлаугазы и Сайлаугуль на выборах: истории трех астанчан",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/saylaubek-saylaugazi-isaylaugul-naviborah-istorii-treh-astanchan-f91ffcf1",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T13:35:00+00:00"
+  },
+  {
+    "id": "rss866cc9364237692b",
+    "category": "Казахстан / Новости",
+    "title": "18:25, 29 Ноября 2026 Казахстанский боксер Фарух Токтасынов гарантировал себе медаль Кубка мира в Ташкенте",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/kazahstanskiy-bokser-faruh-toktasinov-garantiroval-sebe-medal-kubka-mira-v-tashk-f276228b",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T13:25:00+00:00"
+  },
+  {
+    "id": "tg5d43c9b7afd1f4a18c",
+    "category": "Музыка / Рэп",
+    "title": "🥹 A$AP Rocky поделился милым видео со своей 14-месячной дочерью Роки Айриш",
+    "summary": "🥹 A$AP Rocky поделился милым видео со своей 14-месячной дочерью Роки Айриш\nЭто часто моей жизни\nЭто маленькая часть\nНазывается счастьем \nОна словно мини-копия Рианны.\n🥤QuickNRap",
+    "source": "Quick N Rapp",
+    "url": "https://t.me/quicknrapp/31406",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T13:17:16+00:00"
+  },
+  {
+    "id": "rssb6bf4be4c4c2765b",
+    "category": "Казахстан / Новости",
+    "title": "Аким Западно-Казахстанской области проголосовал на выборах депутатов маслихатов",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/press_releases/2487/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T13:12:33+00:00"
+  },
+  {
+    "id": "rssd7357ec3e2befb94",
+    "category": "Казахстан / Новости",
+    "title": "18:12, 29 Ноября 2026 Журналисты, блогеры и известные казахстанцы проголосовали на выборах в маслихаты",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/zhurnalisti-blogeri-i-izvestnie-kazahstantsi-progolosovali-naviborah-vmaslihati-1ed2cdf6",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T13:12:00+00:00"
+  },
+  {
+    "id": "rssa066fcc2e5556a87",
+    "category": "Казахстан / Новости",
+    "title": "18:00, 29 Ноября 2026 «Не хочу, чтобы нас жалели»: создатель проекта «Инвалиды, Алға» — о стендапе и стереотипах",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/ne-hochu-chtobi-nas-zhaleli-sozdatel-proekta-invalidi-alga-o-stendape-i-stereoti-41a94c5e",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T13:00:00+00:00"
+  },
+  {
+    "id": "rsse524f72e4ed47390",
+    "category": "Казахстан / Новости",
+    "title": "Автобус загорелся на ходу в Караганде: на помощь пришли полицейские",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/events/avtobus-zagorelsya-hodu-karagande-pomosch-prishli-614141/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T12:57:43+00:00"
+  },
+  {
+    "id": "rss39fdc0e73ae1d020",
+    "category": "Казахстан / Новости",
+    "title": "В этих странах круглый год лето: куда можно сбежать от зимы",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/my-country/v-etih-stranah-kruglyiy-god-leto-kuda-mojno-sbejat-ot-zimyi-614138/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T12:25:18+00:00"
+  },
+  {
+    "id": "tgc9c229a5d77128ca1e",
+    "category": "Музыка / Рэп",
+    "title": "🚨 Lil Uzi Vert тизерит новую музыку",
+    "summary": "🚨 Lil Uzi Vert тизерит новую музыку\nМы на замке, как ногти Cartier.\nПо слухам, его новый альбом может выйти уже 17 декабря.\nЖдёте новую пластинку от Узи? ❤️/👎\n🥤QuickNRap",
+    "source": "Quick N Rapp",
+    "url": "https://t.me/quicknrapp/31405",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T11:36:16+00:00"
+  },
+  {
+    "id": "rssa0b88ded01cde090",
+    "category": "Казахстан / Новости",
+    "title": "Явка на выборах депутатов маслихатов превысила 50 процентов",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/yavka-izbirateley-tsik-614131/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T11:13:17+00:00"
+  },
+  {
     "id": "rss82e7b7bb6bd121d4",
     "category": "Казахстан / Новости",
     "title": "Семейное голосование и встречи со звёздами: как проходят выборы в Астане",
@@ -38,6 +468,16 @@
     "url": "https://www.inform.kz/ru/kirgizstan-vvodit-obyazatelnuyu-registratsiyu-mopedov-i-skuterov-iz-za-rosta-chi-79d1781a",
     "date": "29.11.2026",
     "published_at": "2026-11-29T10:47:00+00:00"
+  },
+  {
+    "id": "rss5ab14ae43924737c",
+    "category": "Казахстан / Новости",
+    "title": "Пакистан направил военный контингент в Саудовскую Аравию",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/near_east/pakistan-napravil-voennyiy-kontingent-v-saudovskuyu-araviyu-614134/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T10:45:10+00:00"
   },
   {
     "id": "rssc8026d55b9303b3b",
@@ -88,6 +528,16 @@
     "url": "https://www.inform.kz/ru/vizit-prezidenta-rkvmoskvu-idolgozhdannaya-pobeda-kayrata-obzor-nedeli-vkazahsta-024fe50a",
     "date": "29.11.2026",
     "published_at": "2026-11-29T10:15:00+00:00"
+  },
+  {
+    "id": "rss75dec2b87763240f",
+    "category": "Казахстан / Новости",
+    "title": "В Турции мужчина убил возлюбленную и сам привёз её тело в полицию",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/near_east/turtsii-mujchina-ubil-vozlyublennuyu-sam-privz-e-telo-614129/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T10:10:48+00:00"
   },
   {
     "id": "rssfa8735e6225da78c",
@@ -340,6 +790,16 @@
     "published_at": "2026-11-29T05:46:54+00:00"
   },
   {
+    "id": "rssfb879cb701b3a81d",
+    "category": "Казахстан / Новости",
+    "title": "Кибератака на BilimClass: злоумышленник изменил названия школьных предметов",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/newseducation/kiberataka-bilimclass-zloumyishlennik-izmenil-nazvaniya-614124/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T05:25:16+00:00"
+  },
+  {
     "id": "rssc70fb807a29c8b86",
     "category": "Казахстан / Новости",
     "title": "Первые данные о явке на выборах депутатов маслихатов озвучил ЦИК",
@@ -348,6 +808,16 @@
     "url": "https://tengrinews.kz/kazakhstan_news/vboryi-v-maslihatyi-614120/",
     "date": "29.11.2026",
     "published_at": "2026-11-29T05:14:41+00:00"
+  },
+  {
+    "id": "rss02e367f199dfcf14",
+    "category": "Казахстан / Новости",
+    "title": "Как проходит голосование на выборах депутатов маслихата Алматы",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/prohodit-golosovanie-vyiborah-deputatov-maslihata-almatyi-614122/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T05:03:00+00:00"
   },
   {
     "id": "rss99b138542d5b3ea3",
@@ -378,6 +848,16 @@
     "url": "https://tengrinews.kz/kazakhstan_news/skolko-stoit-odin-chas-vashey-rabotyi-kazahstane-podschitali-613475/",
     "date": "29.11.2026",
     "published_at": "2026-11-29T04:34:00+00:00"
+  },
+  {
+    "id": "rssa053158912c1ec07",
+    "category": "Казахстан / Новости",
+    "title": "Платформа BilimClass сообщила о кибератаке",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/newseducation/platforma-bilimclass-soobschila-o-kiberatake-614119/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T04:10:20+00:00"
   },
   {
     "id": "rssbd992a7114a7403a",
@@ -528,6 +1008,16 @@
     "url": "https://www.inform.kz/ru/neblagopriyatnie-meteousloviya-ozhidayutsya-v-chetireh-gorodah-kazahstana-3951f9fb",
     "date": "29.11.2026",
     "published_at": "2026-11-29T01:40:00+00:00"
+  },
+  {
+    "id": "rss51e8202c5053f153",
+    "category": "Казахстан / Новости",
+    "title": "Гороскоп на сегодня: кому пора отпустить прошлое, а кому стоит помириться с близкими",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/horoscopes/goroskop-segodnya-komu-pora-otpustit-proshloe-komu-stoit-614112/",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T01:39:00+00:00"
   },
   {
     "id": "rss23ae17af6a207dc7",
@@ -8168,335 +8658,5 @@
     "url": "https://www.inform.kz/ru/dva-neftyanih-tankera-zagorelis-posle-podriva-na-mine-u-ormuzskogo-proliva-fae5b0da",
     "date": "22.11.2026",
     "published_at": "2026-11-22T19:17:00+00:00"
-  },
-  {
-    "id": "tg5eeab15e560f67c8df",
-    "category": "Музыка / Рэп",
-    "title": "⚡️ Kendrick Lamar дропнул шестой студийный альбом «GNX» ровно два года назад",
-    "summary": "⚡️ Kendrick Lamar дропнул шестой студийный альбом «GNX» ровно два года назад\n«GNX» стал победным завершением после конфликта с Drake и одновременно любовным письмом к вест-кост хип-хопу. \nНазвание альбома связано с редким авто Buick Grand National Experimental 1987 года, который Кендрик купил в 2024 году. Это улучшенная версия той самой машины, на которой его отец вёз его домой из роддома.\nКакие ваши любимые треки с него?\n🥤QuickNRap",
-    "source": "Quick N Rapp",
-    "url": "https://t.me/quicknrapp/31336",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T18:59:58+00:00"
-  },
-  {
-    "id": "rss49d09ed4231212b9",
-    "category": "Казахстан / Новости",
-    "title": "Цепная реакция на трассе под Темиртау: лопнувшее колесо спровоцировало массовое ДТП",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/autonews/tsepnaya-reaktsiya-trasse-temirtau-lopnuvshee-koleso-613631/",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T18:40:00+00:00"
-  },
-  {
-    "id": "rss736d19eb60cd620f",
-    "category": "Казахстан / Новости",
-    "title": "23:31, 22 Ноября 2026 Казахстан представил инициативы по развитию культурных связей на форуме ШОС",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/kazahstan-predstavil-initsiativi-porazvitiyu-kulturnih-svyazey-naforume-shos-638e8e6d",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T18:31:00+00:00"
-  },
-  {
-    "id": "rss78199f5253ef5411",
-    "category": "Казахстан / Новости",
-    "title": "22:48, 22 Ноября 2026 Все аэропорты Бельгии остановят работу из-за общенациональной забастовки",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/vse-aeroporti-belgii-ostanovyat-rabotu-iz-za-obshenatsionalnoy-zabastovki-94e559b6",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T17:48:00+00:00"
-  },
-  {
-    "id": "rss5d3ef06d28f898f6",
-    "category": "Казахстан / Новости",
-    "title": "Всплеск атак на суда в Ормузе: в октябре зафиксировано рекордное число нападений",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/world_news/vsplesk-atak-suda-ormuze-oktyabre-zafiksirovano-rekordnoe-613626/",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T17:43:00+00:00"
-  },
-  {
-    "id": "tgce8dc66234169c48cc",
-    "category": "Музыка / Рэп",
-    "title": "🔥 Don Toliver и Travis Scott вайбят под трек «Party With The Boys» в Майами.",
-    "summary": "🔥 Don Toliver и Travis Scott вайбят под трек «Party With The Boys» в Майами. \nНовый альбом Дона уже 4 декабря.\n🥤QuickNRap",
-    "source": "Quick N Rapp",
-    "url": "https://t.me/quicknrapp/31335",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T16:59:58+00:00"
-  },
-  {
-    "id": "rssca4aa5cc69a487b8",
-    "category": "Казахстан / Новости",
-    "title": "21:59, 22 Ноября 2026 Кандидатам в президенты Франции разрешат посетить секретные военные объекты",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/kandidatam-v-prezidenti-frantsii-razreshat-posetit-sekretnie-voennie-obekti-77778aff",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T16:59:00+00:00"
-  },
-  {
-    "id": "rssec66868612a905a6",
-    "category": "Казахстан / Новости",
-    "title": "Мальчик провалился под тонкий лёд в Восточном Казахстане: его доставили в больницу",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/malchik-provalilsya-tonkiy-ld-vostochnom-kazahstane-613627/",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T16:45:00+00:00"
-  },
-  {
-    "id": "rsse39e7254079a9b4c",
-    "category": "Казахстан / ЦА",
-    "title": "Долговая контрацепция: почему кредиты заставляют казахстанцев откладывать рождение детей",
-    "summary": "Может ли банковский кредит стать причиной отказа от рождения ребёнка? Международные исследования показывают, что может: ипотека, потребительские кредиты и микрозаймы ограничивают свободные доходы, заставляя откладывать родительство до достижения финансовой стабильности. В Казахстане, где число рождений за четыре года сократилось почти на четверть, ",
-    "source": "98mag",
-    "url": "https://www.98mag.kz/likbez/obshhestvo/dolgovaya-kontraczepcziya-pochemu-kredity-zastavlyayut-kazahstanczev-otkladyvat-rozhdenie-detej/",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T16:15:27+00:00"
-  },
-  {
-    "id": "rss970ecb2f0e795186",
-    "category": "Казахстан / Новости",
-    "title": "21:10, 22 Ноября 2026 Астану и ряд регионов Казахстана накроет туман",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/astanu-iryad-regionov-kazahstana-nakroet-tuman-12239ec5",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T16:10:00+00:00"
-  },
-  {
-    "id": "tg150d22f789c6afa792",
-    "category": "Музыка / Рэп",
-    "title": "🏎 Новые БЫСТРЕЙШИЕ серверы в Quick VPN",
-    "summary": "🏎 Новые БЫСТРЕЙШИЕ серверы в Quick VPN\nПять устройств в одной подписке — всего 40 ₽ за устройство.\nТестовая подписка доступна всем, даже если ты уже пользовался пробным периодом раньше. Попробуй.\nQuick VPN",
-    "source": "Quick N Rapp",
-    "url": "https://t.me/quicknrapp/31334",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T15:59:58+00:00"
-  },
-  {
-    "id": "rssda8af2fd526f6676",
-    "category": "Казахстан / Новости",
-    "title": "20:49, 22 Ноября 2026 Семь человек погибли при пожаре на кондитерской фабрике в Индонезии",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/sem-chelovek-pogibli-pri-pozhare-na-konditerskoy-fabrike-v-indonezii-4517735b",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T15:49:00+00:00"
-  },
-  {
-    "id": "rss87b54c0de30a0238",
-    "category": "Казахстан / Новости",
-    "title": "Штормовые предупреждения объявлены по всему Казахстану",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/shtormovyie-preduprejdeniya-obyyavlenyi-po-vsemu-kazahstanu-613624/",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T15:48:00+00:00"
-  },
-  {
-    "id": "rss8aacdb653b3e8689",
-    "category": "Казахстан / Новости",
-    "title": "20:30, 22 Ноября 2026 Германия усилит борьбу с домогательствами среди военнослужащих бундесвера",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/germaniya-usilit-borbu-s-domogatelstvami-sredi-voennosluzhashih-bundesvera-a9d47174",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T15:30:00+00:00"
-  },
-  {
-    "id": "tg0a48c94a196fa33f97",
-    "category": "Музыка / Рэп",
-    "title": "🙏 Фанаты считают, что нашли возможную отсылку к XXXTentacion в GTA 6.",
-    "summary": "🙏 Фанаты считают, что нашли возможную отсылку к XXXTentacion в GTA 6.\nОдно из кладбищ в игре привлекло внимание фанатов рэпера. По их мнению, одна из могил может быть отсылкой к покойному артисту из Флориды. Находка завирусилась в соцсетях, и теперь фанаты гадают, действительно ли Rockstar добавила скрытую отсылку к Джасею.\nОтсылка или совпадение?\n🥤QuickNRap",
-    "source": "Quick N Rapp",
-    "url": "https://t.me/quicknrapp/31331",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T14:59:58+00:00"
-  },
-  {
-    "id": "rss18649e00e224dd33",
-    "category": "Казахстан / Новости",
-    "title": "В Павлодарской области мужчина повредил шесть камер фиксации нарушений ПДД",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/pavlodarskoy-oblasti-mujchina-povredil-shest-kamer-fiksatsii-613623/",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T14:51:13+00:00"
-  },
-  {
-    "id": "rssea9b3705a40adb08",
-    "category": "Казахстан / Новости",
-    "title": "19:47, 22 Ноября 2026 МИД Ирана подтвердил продолжение дипломатических контактов с США",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/mid-irana-podtverdil-prodolzhenie-diplomaticheskih-kontaktov-s-ssha-36cf57aa",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T14:47:00+00:00"
-  },
-  {
-    "id": "rss69d619c0f20b6422",
-    "category": "Казахстан / Новости",
-    "title": "19:31, 22 Ноября 2026 «Барыс» уступил минскому «Динамо» и потерпел третье поражение подряд",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/baris-ustupil-minskomu-dinamo-ipoterpel-trete-porazhenie-podryad-4c78fce8",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T14:31:00+00:00"
-  },
-  {
-    "id": "rss2cb99f766cbe447f",
-    "category": "Казахстан / Новости",
-    "title": "Жители семи стран Европы вышли на митинги, требуя повышения зарплат и пенсий",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/world_news/jiteli-semi-stran-evropyi-vyishli-mitingi-trebuya-613621/",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T14:08:54+00:00"
-  },
-  {
-    "id": "rssccac0742fc4d6ec5",
-    "category": "Казахстан / Новости",
-    "title": "18:45, 22 Ноября 2026 Победителей международного турнира по конному спорту наградили в Астане",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/pobediteley-mezhdunarodnogo-turnira-pokonnomu-sportu-nagradili-vastane-3775a2b7",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T13:45:00+00:00"
-  },
-  {
-    "id": "rssece8e6c3ef655cef",
-    "category": "Казахстан / Новости",
-    "title": "18:24, 22 Ноября 2026 Британский пловец совершил трехдневный заплыв через Ормузский пролив",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/britanskiy-plovets-sovershil-trehdnevniy-zapliv-cherez-ormuzskiy-proliv-94590c2a",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T13:24:00+00:00"
-  },
-  {
-    "id": "rss2eeefa5fafd1c257",
-    "category": "Казахстан / Новости",
-    "title": "Более 200 оползнеопасных участков выявили в Алматы",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/bolee-200-opolzneopasnyih-uchastkov-vyiyavili-v-almatyi-613622/",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T13:06:50+00:00"
-  },
-  {
-    "id": "rssc009811651f894e6",
-    "category": "Казахстан / Новости",
-    "title": "18:00, 22 Ноября 2026 Особое место для каждого: о чем рассказывает внутреннее убранство казахской юрты",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/osoboe-mesto-dlya-kazhdogo-o-chem-rasskazivaet-vnutrennee-ubranstvo-kazahskoy-yu-076c914c",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T13:00:00+00:00"
-  },
-  {
-    "id": "tg336b2f7f8552c19b2e",
-    "category": "Музыка / Рэп",
-    "title": "😭 Никто: «Snoop Dogg, который может запостить в свои соцсети вообще что угодно» 🥤QuickNRap",
-    "summary": "😭 Никто:\n«Snoop Dogg, который может запостить в свои соцсети вообще что угодно»\n🥤QuickNRap",
-    "source": "Quick N Rapp",
-    "url": "https://t.me/quicknrapp/31330",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T12:59:58+00:00"
-  },
-  {
-    "id": "rss20f5db9d18f91a56",
-    "category": "Казахстан / ЦА",
-    "title": "«Обсессия» наоборот: как «Свадьба светлячков» возрождает интерес к яндере",
-    "summary": "Этой осенью стартовала одна из самых долгожданных аниме-экранизаций — «Свадьба светлячков». Оригинальная веб-манга Орэко Татибаны о навязчивой любви наёмного убийцы к аристократке была крайне популярна и возродила интерес массовой аудиторию к аниме-архетипу «яндере». Однако интерес к адаптации режиссёра Такахиро Камэи («Несносные пришельцы») только",
-    "source": "98mag",
-    "url": "https://www.98mag.kz/kultura/kino/obsessiya-naoborot-kak-svadba-svetlyachkov-vozrozhdaet-interes-k-yandere/",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T12:59:40+00:00"
-  },
-  {
-    "id": "rss8e652960d4938579",
-    "category": "Казахстан / Новости",
-    "title": "17:49, 22 Ноября 2026 Первый турнир UFC в Казахстане: названы две подходящие арены",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/perviy-turnir-ufc-v-kazahstane-nazvani-dve-podhodyashie-areni-e33d562b",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T12:49:00+00:00"
-  },
-  {
-    "id": "rss09501f0b401c67c4",
-    "category": "Казахстан / Новости",
-    "title": "17:36, 22 Ноября 2026 Казахстанские сейсмологи зафиксировали землетрясение в Китае магнитудой 5.0",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/kazahstanskie-seysmologi-zafiksirovali-zemletryasenie-v-kitae-magnitudoy-50-05dcf047",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T12:36:00+00:00"
-  },
-  {
-    "id": "rss5929a3ffc787d53a",
-    "category": "Казахстан / Новости",
-    "title": "17:18, 22 Ноября 2026 Более 200 оползнеопасных участков выявили в Алматы: что говорят спасатели",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/bolee-200-opolzneopasnih-uchastkov-viyavili-v-almati-chto-govoryat-spasateli-469db5a0",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T12:18:00+00:00"
-  },
-  {
-    "id": "rssb5d07e9405b141d6",
-    "category": "Казахстан / Новости",
-    "title": "Генсек НАТО пообещал защищать “каждый дюйм территории“ Польши",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/world_news/gensek-nato-poobeschal-zaschischat-kajdyiy-dyuym-territorii-613619/",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T12:09:31+00:00"
-  },
-  {
-    "id": "rssc1fe45f1fd0da0fd",
-    "category": "Казахстан / Новости",
-    "title": "17:07, 22 Ноября 2026 Почему директора и завучи школ Кокшетау лишились доплат за степень магистра",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/pochemu-direktora-izavuchi-shkol-kokshetau-lishilis-doplat-zastepen-magistra-7393912a",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T12:07:00+00:00"
-  },
-  {
-    "id": "rss9302ffea75727ab1",
-    "category": "Казахстан / Новости",
-    "title": "16:53, 22 Ноября 2026 Перекресток Достык-Сатпаева временно перекроют в Алматы",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/perekrestok-dostik-satpaeva-vremenno-perekroyut-v-almati-acd9bfef",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T11:53:00+00:00"
-  },
-  {
-    "id": "rss02290dec1de5097a",
-    "category": "Казахстан / Новости",
-    "title": "16:44, 22 Ноября 2026 Иорданский авиаперевозчик планирует выйти на рынок Казахстана",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/iordanskiy-aviaperevozchik-planiruet-viyti-na-rinok-kazahstana-c8622bbe",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T11:44:00+00:00"
-  },
-  {
-    "id": "rssd6a743336bf314bf",
-    "category": "Казахстан / Новости",
-    "title": "16:24, 22 Ноября 2026 Пожар в СДЮШОР Алматы уничтожил соседнее караоке: владельцы обратились за помощью",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/pozhar-v-sdyushor-almati-unichtozhil-sosednee-karaoke-vladeltsi-obratilis-za-pom-dd376f82",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T11:24:00+00:00"
   }
 ]
