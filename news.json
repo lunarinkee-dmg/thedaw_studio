@@ -1,5 +1,175 @@
 [
   {
+    "id": "rsse86be27d1611b044",
+    "category": "Казахстан / Новости",
+    "title": "07:39, 29 Ноября 2026 Первые избиратели проголосовали на выборах депутатов маслихата Астаны",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/pervie-izbirateli-progolosovali-na-viborah-deputatov-maslihata-astani-3c84cbbb",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T02:39:00+00:00"
+  },
+  {
+    "id": "rss169256a3ccf37499",
+    "category": "Казахстан / Новости",
+    "title": "07:30, 29 Ноября 2026 Очереди с раннего утра — как проходят выборы депутатов маслихатов в Алматы",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/ocheredi-s-rannego-utra-kak-prohodyat-vibori-deputatov-maslihatov-v-almati-e3483da3",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T02:30:00+00:00"
+  },
+  {
+    "id": "rssd390b917f6308fa7",
+    "category": "Казахстан / Новости",
+    "title": "07:21, 29 Ноября 2026 Бесплатный проезд в день выборов доступен жителям Астаны",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/besplatniy-proezd-v-den-viborov-dostupen-zhitelyam-astani-d7b2e43e",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T02:21:00+00:00"
+  },
+  {
+    "id": "rss4ef6b7fdba9763f3",
+    "category": "Казахстан / Новости",
+    "title": "07:10, 29 Ноября 2026 36 избирательных участков развернули в воинских частях Нацгвардии",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/36-izbiratelnih-uchastkov-razvernuli-v-voinskih-chastyah-natsgvardii-6623cb6c",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T02:10:00+00:00"
+  },
+  {
+    "id": "rss5d0e1e568f13c68f",
+    "category": "Казахстан / Новости",
+    "title": "07:00, 29 Ноября 2026 29 ноября. Календарь Казинформа «Даты. События»",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/29-noyabrya-kalendar-kazinforma-dati-sobitiya-e48b7bb3",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T02:00:00+00:00"
+  },
+  {
+    "id": "rss1d98ef31141c599e",
+    "category": "Казахстан / Новости",
+    "title": "07:00, 29 Ноября 2026 Внеочередные выборы в маслихаты начались в Казахстане",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/vneocherednie-vibori-vmaslihati-startovali-vkazahstane-c356bd96",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T02:00:00+00:00"
+  },
+  {
+    "id": "rssf6238ab7998c4bf1",
+    "category": "Казахстан / Новости",
+    "title": "06:52, 29 Ноября 2026 10 избирательных участков открылись в 06:00 в Карагандинской области",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/10-izbiratelnih-uchastkov-otkrilis-v-6-utra-v-karagandinskoy-oblasti-ad3b93bb",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T01:52:00+00:00"
+  },
+  {
+    "id": "rsse4b55b885fb7829f",
+    "category": "Казахстан / Новости",
+    "title": "06:40, 29 Ноября 2026 Неблагоприятные метеоусловия ожидаются в четырех городах Казахстана",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/neblagopriyatnie-meteousloviya-ozhidayutsya-v-chetireh-gorodah-kazahstana-3951f9fb",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T01:40:00+00:00"
+  },
+  {
+    "id": "rss23ae17af6a207dc7",
+    "category": "Казахстан / Новости",
+    "title": "06:37, 29 Ноября 2026 Для 270 солдат Нацгвардии выборы в Костанае стали первыми в жизни",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/dlya-270-soldat-natsgvardii-vibori-v-kostanae-stali-pervimi-v-zhizni-c249ecb8",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T01:37:00+00:00"
+  },
+  {
+    "id": "rssb6df8e445a4db4a4",
+    "category": "Казахстан / Новости",
+    "title": "06:21, 29 Ноября 2026 Выборы в маслихаты: специальные избирательные участки открылись в Усть-Каменогорске",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/bratya-bliznetsi-pervimi-progolosovali-nazakritom-uchastke-vvoinskoy-chasti-ust--2e0a6653",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T01:21:00+00:00"
+  },
+  {
+    "id": "rss52c75821aa69f3a6",
+    "category": "Казахстан / Новости",
+    "title": "05:58, 29 Ноября 2026 Mercedes предложит сотрудникам до 422 тысяч евро за увольнение",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/mercedes-predlozhit-sotrudnikam-do-422-tisyach-evro-za-uvolnenie-37b256f5",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T00:58:00+00:00"
+  },
+  {
+    "id": "rss99fbd4de86b5d0d4",
+    "category": "Казахстан / Новости",
+    "title": "05:23, 29 Ноября 2026 После рекордного затишья на Солнце возобновились вспышки",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/posle-rekordnogo-zatishya-na-solntse-vozobnovilis-vspishki-b292a332",
+    "date": "29.11.2026",
+    "published_at": "2026-11-29T00:23:00+00:00"
+  },
+  {
+    "id": "rssd2f8a1b91e85c404",
+    "category": "Казахстан / Новости",
+    "title": "04:55, 29 Ноября 2026 Президент Бразилии назначил 75-летнего банкира министром финансов",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/prezident-brazilii-naznachil-75-letnego-bankira-ministrom-finansov-6b8ba30a",
+    "date": "28.11.2026",
+    "published_at": "2026-11-28T23:55:00+00:00"
+  },
+  {
+    "id": "rssbcd91371f328aa57",
+    "category": "Казахстан / Новости",
+    "title": "04:24, 29 Ноября 2026 Талас станет культурной столицей тюркского мира в 2028 году",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/talas-stanet-kulturnoy-stolitsey-tyurkskogo-mira-v-2028-godu-aeec865a",
+    "date": "28.11.2026",
+    "published_at": "2026-11-28T23:24:00+00:00"
+  },
+  {
+    "id": "rss1f902338a4ec0a4e",
+    "category": "Казахстан / Новости",
+    "title": "03:54, 29 Ноября 2026 Состояние Илона Маска за сутки выросло почти на $40 млрд",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/sostoyanie-ilona-maska-za-sutki-viroslo-pochti-na-40-mlrd-5edca3e0",
+    "date": "28.11.2026",
+    "published_at": "2026-11-28T22:54:00+00:00"
+  },
+  {
+    "id": "rss187e9a95ae1dc3a8",
+    "category": "Казахстан / Новости",
+    "title": "03:27, 29 Ноября 2026 «Вкусная» для НПЗ: глава КТК объяснил ценность нефти CPC Blend",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/vkusnaya-dlya-npz-glava-ktk-obyasnil-tsennost-nefti-cpc-blend-223361ac",
+    "date": "28.11.2026",
+    "published_at": "2026-11-28T22:27:00+00:00"
+  },
+  {
+    "id": "rss8e89f5b34c421830",
+    "category": "Казахстан / Новости",
+    "title": "02:51, 29 Ноября 2026 Движение городских автобусов начали отслеживать в реальном времени в Караганде",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/dvizhenie-gorodskih-avtobusov-nachali-otslezhivat-vrealnom-vremeni-vkaragande-d06f3b6e",
+    "date": "28.11.2026",
+    "published_at": "2026-11-28T21:51:00+00:00"
+  },
+  {
     "id": "rssc29ae489b8e0ddbe",
     "category": "Казахстан / Новости",
     "title": "02:20, 29 Ноября 2026 Казахстан и Канада планируют расширить сотрудничество в энергетике и урановой отрасли",
@@ -8048,135 +8218,5 @@
     "url": "https://tengrinews.kz/world_news/otravlenie-alkogolem-indii-18-pogibli-tyisyachi-613606/",
     "date": "22.11.2026",
     "published_at": "2026-11-22T02:43:00+00:00"
-  },
-  {
-    "id": "rss3bd2acbc78e07e38",
-    "category": "Казахстан / Новости",
-    "title": "07:30, 22 Ноября 2026 От 34 инвестиционных документов до «Құрақ көрпе»: чем Казахстан запомнился на COP31",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/ot34-investitsionnih-dokumentov-dokurak-korpe-chem-kazahstan-zapomnilsya-nacop31-14214f33",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T02:30:00+00:00"
-  },
-  {
-    "id": "rss728b0d6ac7c07c19",
-    "category": "Казахстан / Новости",
-    "title": "07:00, 22 Ноября 2026 22 ноября. Календарь Казинформа «Даты. События»",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/22noyabrya-kalendar-kazinforma-dati-sobitiya-9089eeb9",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T02:00:00+00:00"
-  },
-  {
-    "id": "rssfc31f31770d84a1f",
-    "category": "Казахстан / Новости",
-    "title": "“Жизнь на борту – ад“: почти 70 человек застряли на лайнере вечного круиза",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/around-the-world/jizn-bortu-ad-70-zastryali-laynere-vechnogo-kruiza-613605/",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T01:45:00+00:00"
-  },
-  {
-    "id": "rss80ea3236e1c87901",
-    "category": "Казахстан / Новости",
-    "title": "06:30, 22 Ноября 2026 Неблагоприятные метеоусловия прогнозируют в ряде регионов Казахстана",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/neblagopriyatnie-meteousloviya-prognoziruyut-v-ryade-regionov-kazahstan-0d9f6853",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T01:30:00+00:00"
-  },
-  {
-    "id": "rssbc31cd403bf909fe",
-    "category": "Казахстан / Новости",
-    "title": "Водитель внедорожника пытался уйти от полиции и протаранил патрульную машину",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/voditel-vnedorojnika-pyitalsya-uyti-politsii-protaranil-613604/",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T00:47:00+00:00"
-  },
-  {
-    "id": "rss707d5318e81ac0e1",
-    "category": "Казахстан / Новости",
-    "title": "05:35, 22 Ноября 2026 В Стамбуле раскрыли тайну подземелий собора Святой Софии",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/v-stambule-raskrili-taynu-podzemeliy-sobora-svyatoy-sofii-f739eb06",
-    "date": "22.11.2026",
-    "published_at": "2026-11-22T00:35:00+00:00"
-  },
-  {
-    "id": "rss5e3a9e12a77a0fc4",
-    "category": "Казахстан / Новости",
-    "title": "04:51, 22 Ноября 2026 ИИ помог математику приблизиться к разгадке задачи возрастом 167 лет",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/iipomog-matematiku-priblizitsya-krazgadke-zadachi-vozrastom-167-let-b49ecfa6",
-    "date": "21.11.2026",
-    "published_at": "2026-11-21T23:51:00+00:00"
-  },
-  {
-    "id": "rss7011db30c7701799",
-    "category": "Казахстан / Новости",
-    "title": "Кейт Миддлтон откровенно рассказала, как рак изменил её жизнь",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kino-life/keyt-middlton-otkrovenno-rasskazala-kak-rak-izmenil-e-jizn-613603/",
-    "date": "21.11.2026",
-    "published_at": "2026-11-21T23:49:00+00:00"
-  },
-  {
-    "id": "rss444fe776a8cbd357",
-    "category": "Казахстан / Новости",
-    "title": "04:12, 22 Ноября 2026 В домах жамбылцев нашли почти две тысячи нарушений пожарной безопасности",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/vdomah-zhambiltsev-nashli-pochti-dve-tisyachi-narusheniy-pozharnoy-bezopasnosti-acb20e54",
-    "date": "21.11.2026",
-    "published_at": "2026-11-21T23:12:00+00:00"
-  },
-  {
-    "id": "rss6be850619827089b",
-    "category": "Казахстан / Новости",
-    "title": "Иран атаковал американские базы в Бахрейне, после удара вспыхнул пожар",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/world_news/iran-atakoval-amerikanskie-bazyi-bahreyne-udara-vspyihnul-613602/",
-    "date": "21.11.2026",
-    "published_at": "2026-11-21T22:51:00+00:00"
-  },
-  {
-    "id": "rss01c93e81730aaef2",
-    "category": "Казахстан / Новости",
-    "title": "03:40, 22 Ноября 2026 Питьевую воду из загрязненной научились получать с помощью солнца",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/zagryaznennuyu-vodu-nauchilis-prevrashat-v-pitevuyu-v-dubae-b3bdafa2",
-    "date": "21.11.2026",
-    "published_at": "2026-11-21T22:40:00+00:00"
-  },
-  {
-    "id": "rssb17f5cb2c695fa65",
-    "category": "Казахстан / Новости",
-    "title": "03:07, 22 Ноября 2026 В Германии врачи сообщают о нехватке вакцин от гриппа",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/vgermanii-vrachi-soobshayut-onehvatke-vaktsin-otgrippa-341faad8",
-    "date": "21.11.2026",
-    "published_at": "2026-11-21T22:07:00+00:00"
-  },
-  {
-    "id": "rss20521f2232bdd085",
-    "category": "Казахстан / Новости",
-    "title": "Хакеры добрались до ФБР: расследуется взлом главной базы данных",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/usa/hakeryi-dobralis-fbr-rassleduetsya-vzlom-glavnoy-bazyi-613601/",
-    "date": "21.11.2026",
-    "published_at": "2026-11-21T21:53:00+00:00"
   }
 ]
