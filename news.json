@@ -1,5 +1,325 @@
 [
   {
+    "id": "rss30b95ee4d9dd290a",
+    "category": "Казахстан / Новости",
+    "title": "06:30, 10 Декабря 2026 Качество воздуха может ухудшиться сразу в пяти городах Казахстана",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/kachestvo-vozduha-mozhet-uhudshitsya-srazu-v-pyati-gorodah-kazahstana-2a7b345a",
+    "date": "10.12.2026",
+    "published_at": "2026-12-10T01:30:00+00:00"
+  },
+  {
+    "id": "rssb98c7a2e2f3758ec",
+    "category": "Казахстан / Новости",
+    "title": "05:50, 10 Декабря 2026 Деревню у водопада выставили на продажу за 28,5 тысячи евро в Испании",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/derevnyu-u-vodopada-vistavili-na-prodazhu-za-285-tisyachi-evro-v-ispanii-f83fba45",
+    "date": "10.12.2026",
+    "published_at": "2026-12-10T00:50:00+00:00"
+  },
+  {
+    "id": "rssb51db2d45f4b75a2",
+    "category": "Казахстан / Новости",
+    "title": "05:12, 10 Декабря 2026 Сырость и плесень в новых домах: жители Талдыкоргана жалуются на качество жилья",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/sirost-iplesen-vnovih-domah-zhiteli-taldikorgana-zhaluyutsya-nakachestvo-zhilya-36bbcac6",
+    "date": "10.12.2026",
+    "published_at": "2026-12-10T00:12:00+00:00"
+  },
+  {
+    "id": "rss77bec1bc175ede5d",
+    "category": "Казахстан / Новости",
+    "title": "04:36, 10 Декабря 2026 Второй случай заражения оспой обезьян выявили в Бангладеш",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/vtoroy-sluchay-zarazheniya-ospoy-obezyan-viyavili-v-bangladesh-144323ba",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T23:36:00+00:00"
+  },
+  {
+    "id": "rssa048a2b9b2f937ca",
+    "category": "Казахстан / Новости",
+    "title": "04:10, 10 Декабря 2026 Женщина погибла, мужчина госпитализирован после отравления угарным газом в Жетісу",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/zhenshina-pogibla-muzhchina-gospitalizirovan-posle-otravleniya-ugarnim-gazom-v-z-20205e02",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T23:10:00+00:00"
+  },
+  {
+    "id": "rss0978d290a7a90776",
+    "category": "Казахстан / Новости",
+    "title": "03:38, 10 Декабря 2026 Свыше 23 тысяч человек оказались в зоне стихии на Шри-Ланке",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/svishe-23-tisyach-chelovek-okazalis-v-zone-stihii-na-shri-lanke-f82a89a9",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T22:38:00+00:00"
+  },
+  {
+    "id": "rss6310f0aab10368ef",
+    "category": "Казахстан / Новости",
+    "title": "03:01, 10 Декабря 2026 Три человека погибли при аварии школьного автобуса в Непале",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/tri-cheloveka-pogibli-pri-avarii-shkolnogo-avtobusa-v-nepale-98c1e39d",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T22:01:00+00:00"
+  },
+  {
+    "id": "rss126018a00ad618d7",
+    "category": "Казахстан / Новости",
+    "title": "02:43, 10 Декабря 2026 Почти 10 тысяч нарушений ПДД пешеходами зафиксировали в Жетісу",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/pochti-10-tisyach-narusheniy-pdd-peshehodami-zafiksirovali-v-zhetsu-a70a7607",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T21:43:00+00:00"
+  },
+  {
+    "id": "rss57ae273e69145226",
+    "category": "Казахстан / Новости",
+    "title": "02:25, 10 Декабря 2026 Режим ЧС ввели в Парагвае из-за урагана",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/rezhim-chsvveli-vparagvae-iz-za-uragana-f7353dd8",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T21:25:00+00:00"
+  },
+  {
+    "id": "rss1190ccc2d77ac4e1",
+    "category": "Казахстан / Новости",
+    "title": "02:07, 10 Декабря 2026 NASA и Италия создадут жилой модуль для астронавтов на Луне",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/nasa-i-italiya-sozdadut-zhiloy-modul-dlya-astronavtov-na-lune-9de672de",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T21:07:00+00:00"
+  },
+  {
+    "id": "rssec0c635e1fc37c06",
+    "category": "Казахстан / Новости",
+    "title": "01:50, 10 Декабря 2026 Зима в области Жетісу ожидается теплее климатической нормы",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/zima-v-oblasti-zhetsu-ozhidaetsya-teplee-klimaticheskoy-normi-04822c6b",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T20:50:00+00:00"
+  },
+  {
+    "id": "rssf6042434423ce68d",
+    "category": "Казахстан / Новости",
+    "title": "01:35, 10 Декабря 2026 Хакеры украли данные клиентов крупнейшей инвестиционной платформы Великобритании",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/hakeri-ukrali-dannie-klientov-krupneyshey-investitsionnoy-platformi-velikobritan-37ebc591",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T20:35:00+00:00"
+  },
+  {
+    "id": "rss95a1776a513c35c8",
+    "category": "Казахстан / Новости",
+    "title": "01:20, 10 Декабря 2026 Движение на трассе ограничили из-за непогоды в Кызылординской области",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/dvizhenie-na-trasse-ogranichili-iz-za-nepogodi-v-kizilordinskoy-oblasti-d3f62e4a",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T20:20:00+00:00"
+  },
+  {
+    "id": "rss600e5f72808330a3",
+    "category": "Казахстан / Новости",
+    "title": "01:04, 10 Декабря 2026 Нефтяной танкер подорвался на мине в Ормузском проливе",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/neftyanoy-tanker-podorvalsya-namine-vormuzskom-prolive-3d00a93f",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T20:04:00+00:00"
+  },
+  {
+    "id": "rsse1b84f2674adb929",
+    "category": "Казахстан / Новости",
+    "title": "00:48, 10 Декабря 2026 Жительницу Кокшетау арестовали за пьяное вождение без прав",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/zhitelnitsu-kokshetau-arestovali-za-pyanoe-vozhdenie-bez-prav-3f7ad43a",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T19:48:00+00:00"
+  },
+  {
+    "id": "rss60c5eaa01626d8d0",
+    "category": "Казахстан / Новости",
+    "title": "00:33, 10 Декабря 2026 Стадион, «Медеу», LRT и метро: сколько средств выделят на крупные проекты Алматы",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/stadion-medeu-lrt-i-metro-skolko-sredstv-videlyat-na-krupnie-proekti-almati-c742a4ef",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T19:33:00+00:00"
+  },
+  {
+    "id": "rss76fb24e20fe76905",
+    "category": "Казахстан / Новости",
+    "title": "00:20, 10 Декабря 2026 Церемония посвящения в студенты филиала КазНУ прошла в Бишкеке",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/tseremoniya-posvyasheniya-vstudenti-filiala-kaznu-proshla-vbishkeke-5ac0c74e",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T19:20:00+00:00"
+  },
+  {
+    "id": "tg93dfe1425b098cb08d",
+    "category": "Музыка / Рэп",
+    "title": "🤝 Ровно 5 лет назад Ye и Drake провели совместный концерт «Free Larry Hoover».",
+    "summary": "🤝 Ровно 5 лет назад Ye и Drake провели совместный концерт «Free Larry Hoover».\nПрямо со сцены Ye публично попросил Ким Кардашьян вернуться к нему, а Drake даже не смог сдержать эмоций.\nЭто выступление стало одним из самых громких музыкальных событий 2021 года.\n🥤QuickNRap",
+    "source": "Quick N Rapp",
+    "url": "https://t.me/quicknrapp/31547",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T19:04:55+00:00"
+  },
+  {
+    "id": "rss23612afb2624327a",
+    "category": "Казахстан / Новости",
+    "title": "00:04, 10 Декабря 2026 ​Более 500 детей родились в ВКО благодаря программе «Аңсаған сәби»",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/bolee-500-detey-rodilis-vvko-blagodarya-programme-ansagan-sabi-2c1094e2",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T19:04:00+00:00"
+  },
+  {
+    "id": "rss0318072fc7caa7bc",
+    "category": "Казахстан / Новости",
+    "title": "23:50, 09 Декабря 2026 Курьерам в России запретят передвигаться по тротуарам",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/kureram-vrossii-zapretyat-peredvigatsya-potrotuaram-230bf944",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T18:50:00+00:00"
+  },
+  {
+    "id": "rss94c90a53c48425ae",
+    "category": "Казахстан / Новости",
+    "title": "23:39, 09 Декабря 2026 Защиту прав пациентов усилят в Казахстане: пилотный проект стартовал в трех регионах",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/zashitu-prav-patsientov-usilyat-vkazahstane-pilotniy-proekt-startoval-vtreh-regi-c2e8fb85",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T18:39:00+00:00"
+  },
+  {
+    "id": "rss74fe94f0123066bb",
+    "category": "Казахстан / Новости",
+    "title": "23:21, 09 Декабря 2026 Казахстан объявил состав на этап Кубка мира по фехтованию в Китае",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/kazahstan-obyavil-sostav-na-etap-kubka-mira-po-fehtovaniyu-v-kitae-4f924cc0",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T18:21:00+00:00"
+  },
+  {
+    "id": "rss183aae25a254615a",
+    "category": "Казахстан / Новости",
+    "title": "23:06, 09 Декабря 2026 Месторождение на юге Костанайской области намерены изучить геологи",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/mestorozhdenie-nayuge-kostanayskoy-oblasti-namereni-izuchit-geologi-c9ed0f6d",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T18:06:00+00:00"
+  },
+  {
+    "id": "rss8ec554840a5a37e9",
+    "category": "Казахстан / Новости",
+    "title": "22:53, 09 Декабря 2026 Лишь каждый десятый молодой беженец имеет доступ к высшему образованию — ООН",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/lish-kazhdiy-desyatiy-molodoy-bezhenets-imeet-dostup-kvisshemu-obrazovaniyu-oon-2b5e1a35",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T17:53:00+00:00"
+  },
+  {
+    "id": "rssb7a7db3e60e1bed8",
+    "category": "Казахстан / Новости",
+    "title": "22:41, 09 Декабря 2026 Школьников Атырау переведут на дистанционное обучение 10 декабря",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/shkolnikov-atirau-perevedut-na-distantsionnoe-obuchenie-10-dekabrya-b8882eca",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T17:41:00+00:00"
+  },
+  {
+    "id": "tgdb4028734e552ee218",
+    "category": "Музыка / Рэп",
+    "title": "🥀 Сегодня PNB Rock могло бы исполниться 35 лет",
+    "summary": "🥀 Сегодня PNB Rock могло бы исполниться 35 лет\nАртист был убит в результате ограбления в возрасте 30 лет. Фатальной ошибкой стало то, что артист выложил видео по дороге в кафе, а его девушка отметила их местоположение. \nR.I.P. 🕊\n🥤QuickNRap",
+    "source": "Quick N Rapp",
+    "url": "https://t.me/quicknrapp/31543",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T16:40:43+00:00"
+  },
+  {
+    "id": "tg1ab61e5af935cee605",
+    "category": "Культура / Музыка",
+    "title": "Ghostface Killah выступит в Москве и Санкт-Петербурге",
+    "summary": "Ghostface Killah выступит в Москве и Санкт-Петербурге\nЛегендарный участник Wu-Tang Clan возвращается в Россию с двумя сольными концертами! 24 декабря рэпер выступит в Москве, а на следующий день отправится в Санкт-Петербург\nЗа более чем 30 лет карьеры Ghostface Killah стал одной из ключевых фигур нью-йоркского хип-хопа. Его узнаваемая подача, криминальный сторителлинг и участие в культовом альбоме Raekwon «Only Built 4 Cuban Linx…» закрепили за ним статус одного из самых влиятельных рэперов своего поколения\nКонцерты пройдут на площадках BASE:\n24 декабря - Москва\n25 декабря - Санкт-Петербург\n🎫 ",
+    "source": "Toaster",
+    "url": "https://t.me/toastermag/33167",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T16:05:03+00:00"
+  },
+  {
+    "id": "tgd9c11d164d452cd982",
+    "category": "Музыка / Рэп",
+    "title": "🐐 Juice WRLD продолжает получать бриллианты",
+    "summary": "🐐 Juice WRLD продолжает получать бриллианты\nАртист получил сразу 8 новых сертификаций RIAA, а его хит «All Girls Are the Same» официально стал бриллиантовым, преодолев отметку в 10 миллионов эквивалентных единиц в США\nЭто уже второй бриллиантовый сингл в карьере Juice WRLD. Первым стал легендарный «Lucid Dreams».\nLucid Dreams — 15-кратная платина (бриллиантовый статус)\nAll Girls Are the Same — 11-кратная платина (бриллиантовый статус)\nBandit — 8-кратная платина\nRobbery — 8-кратная платина\nArmed & Dangerous — 7-кратная платина\nLean Wit Me — 7-кратная платина\nWishing Well — 6-кратная платина\nCom",
+    "source": "Quick N Rapp",
+    "url": "https://t.me/quicknrapp/31542",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T14:32:48+00:00"
+  },
+  {
+    "id": "tg02b66b56c9c390c046",
+    "category": "Культура / Музыка",
+    "title": "ONYX возвращаются в Россию с LAST TOUR",
+    "summary": "ONYX возвращаются в Россию с LAST TOUR\nВ декабре нью-йоркская хип-хоп группа ONYX выступит в трёх российских городах. Fredro Starr и Sticky Fingaz привезут свои главные хиты — от «Slam» и «Shut 'Em Down» до «Last Dayz». Короче говоря, классика хардкор-рэпа 90-х будет раскачивать танцполы.\n10 декабря — Екатеринбург, «Свобода»\n12 декабря — Санкт-Петербург, «Sound»\n13 декабря — Москва, «Графит»\n🎫 БИЛЕТЫ\ntoaster.mag",
+    "source": "Toaster",
+    "url": "https://t.me/toastermag/33165",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T13:03:44+00:00"
+  },
+  {
+    "id": "tg0dc616d148252016ea",
+    "category": "Музыка / Рэп",
+    "title": "🇷🇺 6ix9ine возвращается в Россию",
+    "summary": "🇷🇺 6ix9ine возвращается в Россию\n15 мая 2027 года рэпер выступит в московском МТС Live Холле. Это станет уже третьим визитом артиста с концертом в Россию — ранее он приезжал в Москву в 2018 и 2022 годах.\nА вы пошли бы на его концерт? ❤️/👎\n🥤QuickNRap",
+    "source": "Quick N Rapp",
+    "url": "https://t.me/quicknrapp/31541",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T12:39:10+00:00"
+  },
+  {
+    "id": "rssa5702f31d0fb277e",
+    "category": "Казахстан / ЦА",
+    "title": "NewJeans вернутся в формате дуэта: что известно о будущем участниц",
+    "summary": "ADOR объявили, что NewJeans вернутся с новым альбомом в следующем году, но в усечённом составе — над записью работают только Хэрин и Хеин. Минджи тем временем присматривается к актёрской карьере, а Ханни готовит сольный музыкальный проект. В агентстве при этом настаивают, что все четыре участницы готовы снова собраться как полноценная группа, если ",
+    "source": "98mag",
+    "url": "https://www.98mag.kz/kultura/newjeans-vernutsya-v-formate-dueta-chto-izvestno-o-budushhem-uchastnicz/",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T12:13:02+00:00"
+  },
+  {
+    "id": "tg8af93a761c30bd14ef",
+    "category": "Музыка / Рэп",
+    "title": "🤬 Trippie Redd наехал на продавцов фейкового мерча со своим изображением.",
+    "summary": "🤬 Trippie Redd наехал на продавцов фейкового мерча со своим изображением.\n— Мужик, этот ни*** торгует поддельным мерчем с моим именем. Настоящий Trippie Redd прямо перед тобой. Зачем ты продаёшь эту хрень?\n— Потому что ты знаменитый.\n— Мне плевать на известность! Ты зарабатываешь на моём имени!\n🥤QuickNRap",
+    "source": "Quick N Rapp",
+    "url": "https://t.me/quicknrapp/31540",
+    "date": "09.12.2026",
+    "published_at": "2026-12-09T11:22:38+00:00"
+  },
+  {
     "id": "rss36f816a260bab69a",
     "category": "Казахстан / Новости",
     "title": "16:10, 09 Декабря 2026 Ограждения могут появиться в местах обитания амурских тигров в Казахстане",
@@ -8038,205 +8358,5 @@
     "url": "https://tengrinews.kz/healthy/u-uje-est-otkazat-rebnku-novom-telefone-ne-possoritsya-612786/",
     "date": "03.12.2026",
     "published_at": "2026-12-03T01:42:00+00:00"
-  },
-  {
-    "id": "rssf4306f8b1f5de029",
-    "category": "Казахстан / Новости",
-    "title": "Почему кредиты в Казахстане такие дорогие. Интервью с главой Нацбанка",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/article/pochemu-kredityi-kazahstane-takie-dorogie-intervyu-glavoy-4789/",
-    "date": "03.12.2026",
-    "published_at": "2026-12-03T01:25:00+00:00"
-  },
-  {
-    "id": "rss7afe777bdf7137be",
-    "category": "Казахстан / Новости",
-    "title": "Банк должен списать кредит и вернуть проценты: что важно знать казахстанцам",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/money/bank-doljen-spisat-kredit-vernut-protsentyi-vajno-znat-613963/",
-    "date": "03.12.2026",
-    "published_at": "2026-12-03T01:07:00+00:00"
-  },
-  {
-    "id": "rss26902e944af7548c",
-    "category": "Казахстан / Новости",
-    "title": "Гороскоп на сегодня: кому удастся получить желаемое, а кому придется пересмотреть свои приоритеты",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/horoscopes/goroskop-segodnya-komu-udastsya-poluchit-jelaemoe-komu-614419/",
-    "date": "03.12.2026",
-    "published_at": "2026-12-03T00:21:00+00:00"
-  },
-  {
-    "id": "rss0d84e941d30d9cf9",
-    "category": "Казахстан / Новости",
-    "title": "Ученые обнаружили предполагаемую гробницу Александра Македонского",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/curious/uchenyie-obnarujili-predpolagaemuyu-grobnitsu-aleksandra-614421/",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T21:48:15+00:00"
-  },
-  {
-    "id": "tga3764e5ce67e0b2584",
-    "category": "Музыка / Рэп",
-    "title": "🔥 Metro Boomin выпустил клип на совместный трек с Travis Scott и Young Thug «TRANCE».",
-    "summary": "🔥 Metro Boomin выпустил клип на совместный трек с Travis Scott и Young Thug «TRANCE».\nРелиз приурочен к 4-летию альбома «Heroes & Villains».\n🥤QuickNRap",
-    "source": "Quick N Rapp",
-    "url": "https://t.me/quicknrapp/31463",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T20:04:37+00:00"
-  },
-  {
-    "id": "tg3fe8c14802bb74959a",
-    "category": "Музыка / Рэп",
-    "title": "🚦Автомобиль на полной скорости влетел в гастрольный автобус Trippie Redd",
-    "summary": "🚦Автомобиль на полной скорости влетел в гастрольный автобус Trippie Redd\nВодитель превысил скорость и проехал на красный свет, после чего столкнулся с автобусом рэпера.\nАртист и его команда не пострадали.\n🥤QuickNRap",
-    "source": "Quick N Rapp",
-    "url": "https://t.me/quicknrapp/31460",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T19:20:28+00:00"
-  },
-  {
-    "id": "tg1ad8a1b233817c220d",
-    "category": "Музыка / Рэп",
-    "title": "😤 The Weeknd прошёл GTA 6 всего за 12 дней",
-    "summary": "😤 The Weeknd прошёл GTA 6 всего за 12 дней\nАртист опубликовал в сторис финальные титры своей игры.\nМои братья чертовски хороши\n🥤QuickNRap",
-    "source": "Quick N Rapp",
-    "url": "https://t.me/quicknrapp/31458",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T17:20:43+00:00"
-  },
-  {
-    "id": "rss166a5bdcdfa18c57",
-    "category": "Казахстан / Новости",
-    "title": "В Астане депутатов соберут для выбора нового акима: названо время",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/astane-deputatov-soberut-vyibora-novogo-akima-nazvano-vremya-614415/",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T15:47:03+00:00"
-  },
-  {
-    "id": "tg487c335058bfdacb14",
-    "category": "Музыка / Рэп",
-    "title": "🌎 Топ-10 артистов и песен Spotify за 2026 год по всему миру",
-    "summary": "🌎 Топ-10 артистов и песен Spotify за 2026 год по всему миру \nТоп-10 артистов:\n1. Bad Bunny\n2. Drake\n3. Taylor Swift\n4. The Weeknd\n5. BTS\n6. Justin Bieber\n7. Bruno Mars\n8. Ariana Grande\n9. Arijit Singh\n10. Michael Jackson\nТоп-10 песен:\n1. End of Beginning — Djo\n2. Babydoll — Dominic Fike\n3. back to friends — sombr\n4. Beauty And A Beat — Justin Bieber, Nicki Minaj\n5. SWIM — BTS\n6. Man I Need — Olivia Dean\n7. The Fate of Ophelia — Taylor Swift\n8. DtMF — Bad Bunny\n9. Billie Jean — Michael Jackson\n10. Iris — The Goo Goo Dolls\n🥤QuickNRap",
-    "source": "Quick N Rapp",
-    "url": "https://t.me/quicknrapp/31456",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T15:45:32+00:00"
-  },
-  {
-    "id": "rssb5d27622b07b73b6",
-    "category": "Казахстан / Новости",
-    "title": "МВД Казахстана изменило правила выдачи РВП и ПМЖ иностранцам - что нужно знать",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/my-country/mvd-kazahstana-izmenilo-pravila-vyidachi-rvp-pmj-614413/",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T14:43:20+00:00"
-  },
-  {
-    "id": "tg9753aaf29c66800067",
-    "category": "Культура / Музыка",
-    "title": "Дарим 10 ПАР БИЛЕТОВ на концерты FRIENDLY THUG 52 NGG + мерч лейбла DOMA",
-    "summary": "Дарим 10 ПАР БИЛЕТОВ на концерты FRIENDLY THUG 52 NGG + мерч лейбла DOMA\nВ декабре состоится два больших концерты в Москве и Санкт-Петербурге\nКаждый из 10 победителей получит два билета и сможет взять с собой друга. А первые три победителя дополнительно заберут фирменные свитшоты лейбла DOMA\nМеста:\n1-3 место: свитшот мерча лейбла DOMA + парные билеты;\n4-10 место: парные билеты \nУсловия:\n- Подписаться на TOASTER\n- Подписаться на DOMA\n- Нажать кнопку «Участвую!»\nИтоги подведем 10 декабря.\ntoaster.mag",
-    "source": "Toaster",
-    "url": "https://t.me/toastermag/33092",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T14:00:08+00:00"
-  },
-  {
-    "id": "rssda2a6a7c244fab33",
-    "category": "Казахстан / ЦА",
-    "title": "TÖRTEU дизайнері Расул Социал шығармашылық еркіндік, ұлттық болмыс және қазақстандық сән туралы",
-    "summary": "Балалық шақтағы ойын қалай сән коллекциясының негізіне айналады? Дизайн арқылы ұрпақтар сабақтастығын, еркіндікке деген ұмтылысты және адамның таңдау құқығын қалай жеткізуге болады? TÖRTEU ұжымының төртінші сән көрсетілімі қарсаңында STEPPE дизайнерлермен сұхбаттар топтамасын жалғастырады. Сән дизайнері Расул Социал өзінің шығармашылық жолы, «Қуырм",
-    "source": "the-steppe.com",
-    "url": "https://the-steppe.com/steppe-qazaqsha/torteu-dizajneri-rasul-social-shygarmashylyk-erkindik-ulttyk-bolmys-zhane-kazakstandyk-san-turaly",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T13:09:06+00:00"
-  },
-  {
-    "id": "rss90ff1d4973b3e975",
-    "category": "Казахстан / Новости",
-    "title": "Участники декабрьских событий получат по 259 500 теңге в Астане",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/uchastniki-dekabrskih-sobyitiy-poluchat-259-500-tenge-astane-614408/",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T13:05:02+00:00"
-  },
-  {
-    "id": "rss8bd51830515b04c6",
-    "category": "Казахстан / Новости",
-    "title": "6 дрифтеров получили арест за одну ночь в Актобе",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/autonews/6-drifterov-poluchili-arest-za-odnu-noch-v-aktobe-614400/",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T13:03:22+00:00"
-  },
-  {
-    "id": "rss76b8515b73f257fa",
-    "category": "Казахстан / ЦА",
-    "title": "Ерболат Беделхан впервые выйдет на подиум на показе TÖRTEU",
-    "summary": "В Алматы 6 декабря объединение казахстанских дизайнеров TÖRTEU представит новую коллекцию KÜZDEU. QANSONAR. В рамках fashion show Ерболат Беделхан впервые выйдет на подиум в качестве модели. Музыкальную часть перформанса представят SAMRATTAMA, dudeontheguitar, Almas и RYSO. Сообщение Ерболат Беделхан впервые выйдет на подиум на показе TÖRTEU появил",
-    "source": "98mag",
-    "url": "https://www.98mag.kz/stil/erbolat-bedelhan-vpervye-vyjdet-na-podium-na-pokaze-torteu/",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T13:01:35+00:00"
-  },
-  {
-    "id": "rss4a1ff5abc3ef9839",
-    "category": "Казахстан / Новости",
-    "title": "Рабочие погибли на стройке в Астане: полиция начала расследование",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/rabochie-pogibli-stroyke-astane-politsiya-nachala-614404/",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T12:41:30+00:00"
-  },
-  {
-    "id": "rss3265583c135eb861",
-    "category": "Казахстан / Новости",
-    "title": "Крупнейший аэропорт Польши отказался от правила “100 миллилитров жидкости“",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/my-country/krupneyshiy-aeroport-evropyi-otkazalsya-pravila-100-614407/",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T12:29:34+00:00"
-  },
-  {
-    "id": "rss56249998374181c6",
-    "category": "Казахстан / Новости",
-    "title": "Еще одна образовательная платформа заявила о взломе в Казахстане",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/tengri-education/odna-obrazovatelnaya-platforma-zayavila-vzlome-kazahstane-614403/",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T12:22:00+00:00"
-  },
-  {
-    "id": "tgc9f666747b811de4f6",
-    "category": "Культура / Музыка",
-    "title": "У Алисы Стяжковой из Cream Soda сразу два повода для радости! Сегодня певица отмечает день рождения и делится ещё одной счастливой новостью - она готовится стать мамой",
-    "summary": "У Алисы Стяжковой из Cream Soda сразу два повода для радости! Сегодня певица отмечает день рождения и делится ещё одной счастливой новостью - она готовится стать мамой\nПоздравляем Алису с днём рождения и грядущим пополнением в семье! Желаем здоровья, любви, вдохновения и побольше счастливых моментов впереди.\ntoaster.mag",
-    "source": "Toaster",
-    "url": "https://t.me/toastermag/33085",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T12:02:01+00:00"
-  },
-  {
-    "id": "rss5f5ff1b6cb9a9e70",
-    "category": "Казахстан / Новости",
-    "title": "Астанчанка купила новое авто, но уже через два месяца начались проблемы - что говорят в салоне",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/autonews/astanchanka-kupila-novoe-avto-uje-dva-mesyatsa-nachalis-614397/",
-    "date": "02.12.2026",
-    "published_at": "2026-12-02T11:15:27+00:00"
   }
 ]
