@@ -1,5 +1,695 @@
 [
   {
+    "id": "rssa8b12d34f11b8afe",
+    "category": "Казахстан / Новости",
+    "title": "В области Жетысу почти три тысячи человек приняли участие в проекте “Халыққа жақын“",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/oblasti-jetyisu-tri-tyisyachi-prinyali-uchastie-proekte-615990/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T15:05:00+00:00"
+  },
+  {
+    "id": "rssc767a2e3081012f9",
+    "category": "Казахстан / Новости",
+    "title": "20:00, 24 Декабря 2026 Более 90 решенных вопросов и проекты на 6,9 млрд тенге — «Әділет жолы» начал работу в Костанайской области",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/bolee-90-reshennih-voprosov-iproekti-na69mlrd-tenge-adlet-zholi-nachal-rabotu-vk-e3d5c561",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T15:00:00+00:00"
+  },
+  {
+    "id": "rssb728c6cc8d135530",
+    "category": "Казахстан / Новости",
+    "title": "19:52, 24 Декабря 2026 Причину перебоев с газом объяснили в Туркестанской области",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/prichinu-pereboev-s-gazom-obyasnili-v-turkestanskoy-oblasti-7cc16330",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T14:52:00+00:00"
+  },
+  {
+    "id": "rss4ce9eff575c4563e",
+    "category": "Казахстан / Новости",
+    "title": "Терял сознание, но продолжал спасать: врачу из ВКО подарили миллион",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/teryal-soznanie-prodoljal-spasat-vrachu-vko-podarili-million-615991/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T14:51:48+00:00"
+  },
+  {
+    "id": "rss87411ecf90454592",
+    "category": "Казахстан / Новости",
+    "title": "Разные фамилии стали проблемой для пассажирки с ребёнком на рейсе из Алматы",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/my-country/raznyie-familii-stali-problemoy-passajirki-rebnkom-reyse-615984/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T14:44:12+00:00"
+  },
+  {
+    "id": "rss59fcb6ad6c7f518d",
+    "category": "Казахстан / Новости",
+    "title": "19:43, 24 Декабря 2026 Около трех тысяч жителей Жетісу стали участниками проекта «Халыққа жақын»",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/okolo-treh-tisyach-zhiteley-zhetsu-stali-uchastnikami-proekta-halikka-zhakin-520f0714",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T14:43:00+00:00"
+  },
+  {
+    "id": "rss533503c13cdc8dd7",
+    "category": "Казахстан / Новости",
+    "title": "Многодетный отец из Жезказгана растрогал Казнет неожиданным сюрпризом",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/curious/mnogodetnyiy-otets-jezkazgana-rastrogal-kaznet-neojidannyim-615963/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T14:35:13+00:00"
+  },
+  {
+    "id": "rssb2675d50a495baaf",
+    "category": "Казахстан / Новости",
+    "title": "19:32, 24 Декабря 2026 Спасатели «Барыса» эвакуировали 44 человека и спасли 192 гражданина с начала года",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/spasateli-barisa-evakuirovali-44-cheloveka-ispasli-192-grazhdanina-snachala-goda-ff472afd",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T14:32:00+00:00"
+  },
+  {
+    "id": "rsse34db6a87cc36a72",
+    "category": "Казахстан / Новости",
+    "title": "Программа “Болашаққа жол“: как в Казахстане готовят кадры для промышленности",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/programma-bolashakka-jol-v-kazahstane-gotovyat-kadryi-615985/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T14:30:00+00:00"
+  },
+  {
+    "id": "rssd3cbfd29efbd0ac6",
+    "category": "Казахстан / Новости",
+    "title": "19:25, 24 Декабря 2026 Россия продлила беспошлинный экспорт зерна за пределы ЕАЭС",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/rossiya-prodlila-besposhlinniy-eksport-zerna-za-predeli-eaes-6b39f19b",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T14:25:00+00:00"
+  },
+  {
+    "id": "rssc2c249de9f50e173",
+    "category": "Казахстан / Новости",
+    "title": "19:12, 24 Декабря 2026 Отличники, олимпиадники и юная кыргызстанка: кого пригласили на Президентскую елку",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/prezidentskaya-elka-sobrala-100-detey-sovsego-kazahstana-fbfa9093",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T14:12:00+00:00"
+  },
+  {
+    "id": "rss72729a336edcf5a7",
+    "category": "Казахстан / Новости",
+    "title": "400 тысяч теңге в коробке из-под наушников: в Павлодаре судят главного санврача",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/korobka-iz-pod-naushnikov-400-tyisyach-tenge-pavlodare-615989/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T14:11:58+00:00"
+  },
+  {
+    "id": "rss1564501588bdb577",
+    "category": "Казахстан / Новости",
+    "title": "19:05, 24 Декабря 2026 17 человек и две машины скорой помощи вызволили из снежного плена в Туркестанской области",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/lyudey-i-mashini-skoroy-pomoshi-vizvolili-iz-snezhnogo-plena-v-turkestanskoy-obl-82d6a28f",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T14:05:00+00:00"
+  },
+  {
+    "id": "rssfb3f214e5cfd1562",
+    "category": "Казахстан / Новости",
+    "title": "В Алматы продлили пилотный проект LEZ: что это значит для водителей",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/almatyi-prodlili-pilotnyiy-proekt-lez-eto-znachit-voditeley-615979/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T14:05:00+00:00"
+  },
+  {
+    "id": "rssaf5c29aa4a864375",
+    "category": "Казахстан / Новости",
+    "title": "Частный фонд AÑSA Foundation направил 500 миллионов теңге на развитие казахского языка",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/chastnyiy-fond-asa-foundation-napravil-500-millionov-tenge-615981/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T14:02:00+00:00"
+  },
+  {
+    "id": "rssc7f632d3fa9ce62e",
+    "category": "Казахстан / Новости",
+    "title": "19:00, 24 Декабря 2026 Новый Гражданский кодекс и цифровизация юруслуг: Минюст Казахстана обозначил планы на 2027 год",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/noviy-grazhdanskiy-kodeks-itsifrovizatsiya-yuruslug-minyust-kazahstana-oboznachi-0387c360",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T14:00:00+00:00"
+  },
+  {
+    "id": "rss3800b4565bd74571",
+    "category": "Казахстан / Новости",
+    "title": "18:53, 24 Декабря 2026 «Развод века» в Южной Корее завершился выплатой $706 млн",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/razvod-veka-vyuzhnoy-koree-zavershilsya-viplatoy-706mln-a70642a6",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T13:53:00+00:00"
+  },
+  {
+    "id": "tgfd14df72c235b0cdc4",
+    "category": "Музыка / Рэп",
+    "title": "🥵 The Weeknd стал самым прослушиваемым R&B-артистом за всю историю Spotify",
+    "summary": "🥵 The Weeknd стал самым прослушиваемым R&B-артистом за всю историю Spotify\nОн единственный R&B-исполнитель, преодолевший отметку в 100 миллиардов прослушиваний на платформе.\nСлушаете хотя бы один его трек? ❤️/👎\n🥤QuickNRap",
+    "source": "Quick N Rapp",
+    "url": "https://t.me/quicknrapp/31738",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T13:50:35+00:00"
+  },
+  {
+    "id": "rss83eeef655fdd38d5",
+    "category": "Казахстан / Новости",
+    "title": "18:46, 24 Декабря 2026 Кому достаются деньги за музыку в Казахстане: эксперт о реформе авторского права",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/komu-dostayutsya-dengi-zamuziku-vkazahstane-ekspert-oreforme-avtorskogo-prava-cd397b6c",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T13:46:00+00:00"
+  },
+  {
+    "id": "rss3017c8d8e31298b9",
+    "category": "Казахстан / Новости",
+    "title": "Багаж пассажира стал причиной ЧП на борту",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/around-the-world/bagaj-passajira-stal-prichinoy-chp-na-bortu-615973/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T13:39:46+00:00"
+  },
+  {
+    "id": "rsse8ada40b293c0a3c",
+    "category": "Казахстан / Новости",
+    "title": "18:37, 24 Декабря 2026 67 км республиканской трассы отремонтировали в Северо-Казахстанской области",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/67km-respublikanskoy-trassi-otremontirovali-vsevero-kazahstanskoy-oblasti-edfe4c5e",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T13:37:00+00:00"
+  },
+  {
+    "id": "rss5605cace7d5e4f4c",
+    "category": "Казахстан / Новости",
+    "title": "Называть организации в честь казахских родов могут запретить — министр юстиции",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/nazyivat-organizatsii-chest-kazahskih-rodov-mogut-zapretit-615982/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T13:32:05+00:00"
+  },
+  {
+    "id": "rss546e4c2af2dddaea",
+    "category": "Казахстан / Новости",
+    "title": "18:27, 24 Декабря 2026 Касым-Жомарт Токаев поздравил Кэтрин Поллард с назначением на пост главы ООН",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/kasim-zhomart-tokaev-pozdravil-ketrin-pollard-s-naznacheniem-na-post-glavi-oon-42d0be79",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T13:27:00+00:00"
+  },
+  {
+    "id": "rss6da6eb82334c4bb0",
+    "category": "Казахстан / Новости",
+    "title": "18:19, 24 Декабря 2026 Некоторым НПО могут запретить использовать названия казахских родов и племен в Казахстане",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/nekotorim-npo-mogut-zapretit-ispolzovat-nazvaniya-kazahskih-rodov-i-plemen-v-kaz-341ae33e",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T13:19:00+00:00"
+  },
+  {
+    "id": "rss6d49c421203e2103",
+    "category": "Казахстан / Новости",
+    "title": "Кинопарк у “Казахфильма“ в Алматы: когда завершат работы и что появится на территории",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/kinopark-kazahfilma-almatyi-zavershat-rabotyi-chto-615938/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T13:17:00+00:00"
+  },
+  {
+    "id": "rsse173e584ef29b0ea",
+    "category": "Казахстан / Новости",
+    "title": "18:10, 24 Декабря 2026 Подвиг во имя жизни: аким ВКО наградил медицинскую бригаду Тарбагатайской больницы",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/podvig-voimya-zhizni-akim-vko-nagradil-meditsinskuyu-brigadu-tarbagatayskoy-boln-3170e869",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T13:10:00+00:00"
+  },
+  {
+    "id": "rssf8a9a7c456ac2ea1",
+    "category": "Казахстан / Новости",
+    "title": "18:09, 24 Декабря 2026 Военнослужащие в Астане почтили память Бауыржана Момышулы",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/voennosluzhashie-vastane-pochtili-pamyat-bauirzhana-momishuli-276ccb0b",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T13:09:00+00:00"
+  },
+  {
+    "id": "rss1a4d6909f2a248c1",
+    "category": "Казахстан / Новости",
+    "title": "18:05, 24 Декабря 2026 Список обладателей грантов в магистратуру опубликовали в Казахстане",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/spisok-obladateley-grantov-vmagistraturu-opublikovali-vkazahstane-2daae74c",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T13:05:00+00:00"
+  },
+  {
+    "id": "rss9f4e3781f1d0af77",
+    "category": "Казахстан / Новости",
+    "title": "18:02, 24 Декабря 2026 У каждого подвига есть имя: 10 историй мужества казахстанских полицейских",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/u-kazhdogo-podviga-est-imya-10-istoriy-muzhestva-kazahstanskih-politseyskih-b35dd18b",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T13:02:00+00:00"
+  },
+  {
+    "id": "rss3a2b19e62cbfde95",
+    "category": "Казахстан / Новости",
+    "title": "17:57, 24 Декабря 2026 6,5 млрд теңге казахстанцев защитили от интернет-мошенников",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/65mlrd-tenge-kazahstantsev-zashitili-otinternet-moshennikov-df20c68b",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T12:57:00+00:00"
+  },
+  {
+    "id": "rss51956a50a3140389",
+    "category": "Казахстан / Новости",
+    "title": "17:45, 24 Декабря 2026 Какие изменения готовит Минюст Казахстана в 2027 году",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/kakie-izmeneniya-gotovit-minyust-kazahstana-v2027-godu-3720b84d",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T12:45:00+00:00"
+  },
+  {
+    "id": "rss733de73208064456",
+    "category": "Казахстан / Новости",
+    "title": "Пассажир умер на борту самолёта, летевшего в Анкару",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/around-the-world/passajir-umer-na-bortu-samolta-letevshego-v-ankaru-615976/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T12:40:05+00:00"
+  },
+  {
+    "id": "rss4b8800383116210e",
+    "category": "Казахстан / Новости",
+    "title": "17:35, 24 Декабря 2026 История становления казахстанской пограничной службы: Академии КНБ исполнилось 95 лет",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/istoriya-stanovleniya-kazahstanskoy-pogranichnoy-sluzhbi-akademii-knb-ispolnilos-27c7cc5d",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T12:35:00+00:00"
+  },
+  {
+    "id": "rss9a103ad6b89e9dbe",
+    "category": "Казахстан / Новости",
+    "title": "17:31, 24 Декабря 2026 Более 96% местных дорог в области Жетісу находятся в хорошем состоянии - акимат",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/bolee-96-mestnih-dorog-voblasti-zhetsu-nahodyatsya-vhoroshem-sostoyanii-4db5abe7",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T12:31:00+00:00"
+  },
+  {
+    "id": "rss88e83ae2a7b709c7",
+    "category": "Казахстан / Новости",
+    "title": "17:27, 24 Декабря 2026 Можно ли получить компенсацию за ошибки в базах данных Казахстана — ответ Минюста",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/mozhnoli-poluchit-kompensatsiyu-zaoshibki-vbazah-dannih-kazahstana-otvet-minyust-d24e8b09",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T12:27:00+00:00"
+  },
+  {
+    "id": "rss1332d15c16f25080",
+    "category": "Казахстан / Новости",
+    "title": "Токаев поговорил по телефону с Гурбангулы Бердымухамедовым",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/tokaev-pogovoril-telefonu-gurbangulyi-berdyimuhamedovyim-615980/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T12:22:54+00:00"
+  },
+  {
+    "id": "rss2b7107556d22bd49",
+    "category": "Казахстан / Новости",
+    "title": "17:18, 24 Декабря 2026 Президент Казахстана провел телефонный разговор с Гурбангулы Бердымухамедовым",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/prezident-kazahstana-provel-telefonniy-razgovor-sgurbanguli-berdimuhamedovim-b045b9a1",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T12:18:00+00:00"
+  },
+  {
+    "id": "rssd0ab2a7c4b160c8e",
+    "category": "Казахстан / Новости",
+    "title": "17:17, 24 Декабря 2026 Новый Гражданский кодекс: что изменится для владельцев недвижимости в Казахстане",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/noviy-grazhdanskiy-kodeks-chto-izmenitsya-dlyavladeltsev-nedvizhimosti-vkazahsta-ee226ce6",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T12:17:00+00:00"
+  },
+  {
+    "id": "rssb5324413ee80048d",
+    "category": "Казахстан / Новости",
+    "title": "Сколько зарабатывают Дед Мороз и Снегурочка в Казахстане",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/curious/skolko-zarabatyivayut-ded-moroz-i-snegurochka-v-kazahstane-615698/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T12:16:43+00:00"
+  },
+  {
+    "id": "rsse849b0e81cf32af4",
+    "category": "Казахстан / Новости",
+    "title": "Уникальный для Казахстана мост через Иртыш откроют весной 2027 года",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/unikalnyiy-kazahstana-most-irtyish-otkroyut-vesnoy-2027-goda-615966/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T12:02:00+00:00"
+  },
+  {
+    "id": "rss3b6916efa51363af",
+    "category": "Казахстан / Новости",
+    "title": "Токаев созвонился с президентом Азербайджана",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/tokaev-sozvonilsya-s-prezidentom-azerbaydjana-615978/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T12:00:31+00:00"
+  },
+  {
+    "id": "rss29417f84391f17fb",
+    "category": "Казахстан / ЦА",
+    "title": "Искусство помнить: как KazakhYuvelir создает ювелирные коллекции в честь знаковых личностей",
+    "summary": "В этом году KazakhYuvelir исполняется 85 лет. Бренд появился в 1941 году как торговая организация и за десятилетия прошел путь до ювелирного дома с собственным производством, художественным языком и культурной позицией. В основе его философии — мысль, что украшение может хранить память. Именно из нее выросли коллекции-наследие, посвященные Розе Баг",
+    "source": "the-steppe.com",
+    "url": "https://the-steppe.com/steppe-select/kazakhyuvelir-sozdaet-kollekcii-v-chest-znakovyh-lichnostej",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T12:00:00+00:00"
+  },
+  {
+    "id": "rss4bcb348aebbc5e50",
+    "category": "Казахстан / Новости",
+    "title": "Вышла в магазин и не вернулась: в Актобе вынесен приговор по делу о гибели девочки",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/devochka-vyishla-magazin-bulochkami-ne-vernulas-aktobe-615975/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T11:58:17+00:00"
+  },
+  {
+    "id": "rss0a1bcee03287bd54",
+    "category": "Казахстан / Новости",
+    "title": "С 1 января 2027 года пассажирам запретят брать в самолёт популярный гаджет",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/travel-notes/1-yanvarya-2027-goda-passajiram-zapretyat-brat-samolt-615958/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T11:53:10+00:00"
+  },
+  {
+    "id": "tg6afeabe3781eb076cd",
+    "category": "Музыка / Рэп",
+    "title": "🤣 Lucki рассказал, что его 10-летний сын прошёл GTA 6 раньше него самого.",
+    "summary": "🤣 Lucki рассказал, что его 10-летний сын прошёл GTA 6 раньше него самого.\nРэпер поделился этим в своих сторис, опубликовав скриншот сообщения от сына. \nА вы уже прошли GTA 6?\n🥤QuickNRap",
+    "source": "Quick N Rapp",
+    "url": "https://t.me/quicknrapp/31735",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T11:41:20+00:00"
+  },
+  {
+    "id": "rss959af09c8c9b091f",
+    "category": "Казахстан / Новости",
+    "title": "Элитные внедорожники конфисковали по делу о хищении у “Богатырь Көмір“ — АФМ",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/news/elitnyie-vnedorojniki-konfiskovali-delu-hischenii-bogatyir-615972/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T11:29:00+00:00"
+  },
+  {
+    "id": "rssda176b8793804467",
+    "category": "Казахстан / Новости",
+    "title": "Компенсации жертвам преступлений хотят увеличить вдвое в Казахстане",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/kompensatsii-jertvam-prestupleniy-hotyat-uvelichit-vdvoe-615970/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T11:23:49+00:00"
+  },
+  {
+    "id": "rssea64ef870d35b08c",
+    "category": "Казахстан / ЦА",
+    "title": "Корейский «Тед Лассо»? Почему мы влюбились в дораму «Дар» с Ким У Бином",
+    "summary": "5 декабря на Netflix состоялась премьера «Дара» — спортивной дорамы о тренере, способном разглядеть в любом человеке будущую звезду бейсбола, и школьниках, которым предстоит спасти его карьеру. К середине декабря у самой слабой школьной бейсбольной команды Южной Кореи появились преданные болельщики и в Казахстане. В их числе — авторка Гульзада Ксан",
+    "source": "98mag",
+    "url": "https://www.98mag.kz/kultura/korejskij-ted-lasso-pochemu-my-vlyubilis-v-doramu-dar-s-kim-u-binom/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T11:06:26+00:00"
+  },
+  {
+    "id": "rss1c128dee890ab856",
+    "category": "Казахстан / Новости",
+    "title": "Новые заводы и сухой порт: как развивается Костанайская область",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/novyie-zavodyi-suhoy-port-razvivaetsya-kostanayskaya-oblast-615969/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T11:06:04+00:00"
+  },
+  {
+    "id": "rsseb1c2be9e124f9fa",
+    "category": "Казахстан / Новости",
+    "title": "Tesla передала первый Cybercab частному покупателю: автомобиль доставил себя сам",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/electromobiles/tesla-peredala-pervyiy-cybercab-chastnomu-pokupatelyu-615968/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T11:04:28+00:00"
+  },
+  {
+    "id": "rss92eef5abddbf76b3",
+    "category": "Казахстан / ЦА",
+    "title": "«Рэй Ганн»: каким получился проект мечты от создателя «Суперсемейки»",
+    "summary": "На Netflix вышел новый мультфильм Брэда Бёрда — режиссёра «Суперсемейки», «Стального гиганта» и «Рататуй». Великий аниматор мечтал снять «Рэй Ганн» более 30 лет и, когда он наконец вышел, и собрал россыпь номинации на различных премиях, включая «Золотой глобус» и Critics Choice Awards. Абулхаир Жусупов разбирается, какой путь прошёл «проект мечты» ",
+    "source": "98mag",
+    "url": "https://www.98mag.kz/kultura/kino/rej-gann-kakim-poluchilsya-proekt-mechty-ot-sozdatelya-supersemejki/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T11:03:55+00:00"
+  },
+  {
+    "id": "rss09a3279450461874",
+    "category": "Казахстан / ЦА",
+    "title": "Правительство Казахстана высказалось о полном запрете энергетиков",
+    "summary": "Премьер-министр Казахстана Олжас Бектенов ответил на предложение депутатов полностью запретить производство, импорт и продажу энергетических напитков. В правительстве считают, что уже принятые меры соответствуют международной практике, а делать выводы об их эффективности пока рано. Сообщение Правительство Казахстана высказалось о полном запрете эне",
+    "source": "98mag",
+    "url": "https://www.98mag.kz/likbez/pravitelstvo-kazahstana-vyskazalos-o-polnom-zaprete-energetikov/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T10:32:34+00:00"
+  },
+  {
+    "id": "rssd33a5ac17e9fb13c",
+    "category": "Казахстан / Новости",
+    "title": "Осторожная хищница попала на видео в национальном парке “Бұйратау“",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/my-country/ostorojnaya-hischnitsa-popala-video-natsionalnom-parke-615956/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T10:13:38+00:00"
+  },
+  {
+    "id": "rss78c39f42a3f6d04c",
+    "category": "Казахстан / Новости",
+    "title": "Казахстанцы заметили изменения в своих паспортах",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/kazahstantsyi-zametili-izmeneniya-v-svoih-pasportah-615941/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T10:06:42+00:00"
+  },
+  {
+    "id": "rsseb89bbf78cc245be",
+    "category": "Казахстан / ЦА",
+    "title": "ООН впервые возглавит женщина",
+    "summary": "Генеральная Ассамблея ООН назначила дипломатку из Гайаны Кэтрин Поллард временно исполняющей обязанности генерального секретаря организации. Она станет первой женщиной в истории, которая возглавит ООН. Её полномочия начнутся 1 января 2027 года и продлятся до 28 февраля. Сообщение ООН впервые возглавит женщина появились сначала на 98mag .",
+    "source": "98mag",
+    "url": "https://www.98mag.kz/likbez/oon-vpervye-vozglavit-zhenshhina/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T09:56:57+00:00"
+  },
+  {
+    "id": "rss064d9303c6ea988c",
+    "category": "Казахстан / Новости",
+    "title": "Арматура с LRT пробила автомобиль в Астане: владелица оценила ущерб, но её отправили в суд",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/events/armartura-lrt-probila-avtomobil-astane-vladelitsa-otsenila-615957/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T09:56:00+00:00"
+  },
+  {
+    "id": "rss689feb484a652693",
+    "category": "Казахстан / Новости",
+    "title": "“Мама, ты моя радость и гордость“: видео с малышом растрогало Казнет",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/curious/mama-moya-radost-gordost-video-malyishom-rastrogalo-kaznet-615951/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T09:52:21+00:00"
+  },
+  {
+    "id": "rss91481acf9a09434d",
+    "category": "Казахстан / ЦА",
+    "title": "«Времяның» уақыты келді. Дүркіреген газеттің соңғы жаңғырығы",
+    "summary": "Бүгін 27 жылдық тарихы бар «Время» газетінің соңғы етжеңді нөмірі шықты. 26 желтоқсанда «Время» баспа нұсқада шығуды тоқтатып, толықтай онлайн форматқа көшеді. Басылым бұған оқырманның онлайнға ауысқаны және қағаз, баспа мен тарату шығынының өскені себеп деді. 1999 жылдан бері үздіксіз шығып тұрған «Времяның» жүріп өткен жолы қандай, бір кездері ап",
+    "source": "98mag",
+    "url": "https://www.98mag.kz/likbez/istorii/vremyanyn-uaqyty-keldi-durkiregen-gazettin-songy-zhangyrygy/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T09:50:55+00:00"
+  },
+  {
+    "id": "rss374e3d42104ef710",
+    "category": "Казахстан / Новости",
+    "title": "До -17 и гололедица - какой будет погода в Астане и Алматы",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/do-17-i-gololeditsa-kakoy-budet-pogoda-v-astane-i-almatyi-615959/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T09:36:12+00:00"
+  },
+  {
+    "id": "tge1aaf0238781dd9b3d",
+    "category": "Музыка / Рэп",
+    "title": "❤️‍🔥 A$AP Rocky и Rihanna не сдерживают эмоций",
+    "summary": "❤️‍🔥 A$AP Rocky и Rihanna не сдерживают эмоций \nКажется, четвёртый ребёнок уже на подходе.\n🥤QuickNRap",
+    "source": "Quick N Rapp",
+    "url": "https://t.me/quicknrapp/31734",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T09:24:10+00:00"
+  },
+  {
+    "id": "rssaa1030ddc48bbfec",
+    "category": "Казахстан / Новости",
+    "title": "Дизайнер показал, как бы выглядел новый электрический Toyota LandRunner",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/electromobiles/dizayner-pokazal-byi-vyiglyadel-novyiy-elektricheskiy-toyota-615948/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T09:10:25+00:00"
+  },
+  {
+    "id": "rss9b500c125422fdfa",
+    "category": "Казахстан / Новости",
+    "title": "Земля подорожает в Алматы с 2027 года - как изменятся ставка и цены",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/home-news/zemlya-podorojaet-almatyi-2027-goda-izmenitsya-stavka-tsenyi-615939/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T09:08:42+00:00"
+  },
+  {
+    "id": "rss8f811d6a064202bb",
+    "category": "Казахстан / Новости",
+    "title": "Защиту авторских прав и цифровизацию отрасли обсудили представители КазАК и ВОИС ООН",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/zaschitu-avtorskih-prav-tsifrovizatsiyu-otrasli-obsudili-615910/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T09:03:00+00:00"
+  },
+  {
+    "id": "rss45b4a444cfbc37da",
+    "category": "Казахстан / Новости",
+    "title": "Астанчане проголосовали против застройки жилого массива “Энергетик“",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/home-news/astanchane-progolosovali-protiv-zastroyki-jilogo-massiva-615944/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T08:17:51+00:00"
+  },
+  {
+    "id": "rss7cd79824ee89d491",
+    "category": "Казахстан / Новости",
+    "title": "⁠Казахстанец показал, на что способен отец, когда мама уехала",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/curious/kazahstanets-pokazal-chto-sposoben-otets-mama-uehala-615934/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T08:06:57+00:00"
+  },
+  {
+    "id": "rss16995f5352b7d478",
+    "category": "Казахстан / Новости",
+    "title": "Инвестиции в людей: как Нархоз меняет систему работы преподавателей",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/article/investitsii-lyudey-narhoz-menyaet-sistemu-rabotyi-4890/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T08:02:00+00:00"
+  },
+  {
+    "id": "rss065fa823b50b7c3a",
+    "category": "Казахстан / Новости",
+    "title": "Одни – в “Чёрном беркуте“, другой – всё ещё в СИЗО: где содержатся пожизненно осуждённые по громким делам",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/odni-chrnom-berkute-vs-esch-sizo-soderjatsya-pojiznenno-615874/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T07:58:00+00:00"
+  },
+  {
+    "id": "rss41f0625865a8fc7f",
+    "category": "Казахстан / Новости",
+    "title": "Санта-Клаус уже раздаёт подарки? Где сейчас находится рождественский волшебник",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/around-the-world/santa-klaus-razdat-podarki-seychas-nahoditsya-rojdestvenskiy-615940/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T07:54:27+00:00"
+  },
+  {
+    "id": "rss84170a5ecc5188c8",
+    "category": "Казахстан / Новости",
+    "title": "Удар ногой по чужому Haval обошёлся астанчанину в 216 тысяч",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/udar-nogoy-chujomu-haval-oboshlsya-astanchaninu-216-tyisyach-615953/",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T07:50:43+00:00"
+  },
+  {
     "id": "rss8431866b87195e11",
     "category": "Казахстан / Новости",
     "title": "12:34, 24 Декабря 2026 Более 82 млрд теңге ущерба возместили потерпевшим в Казахстане",
@@ -142,8 +832,8 @@
   {
     "id": "rss369d01c96e57503c",
     "category": "Казахстан / ЦА",
-    "title": "Выход за рамки институциональной критики: о выставке первокурсников inVision U в AMA",
-    "summary": "21 декабря в Almaty Museum of Arts состоялась презентация проектов студентов первого курса нового института inVision U. Сообщение Выход за рамки институциональной критики: о выставке первокурсников inVision U в AMA появились сначала на 98mag .",
+    "title": "Выход за рамки институциональной критики или как прошла выставка первокурсников inVision U",
+    "summary": "21 декабря в Almaty Museum of Arts состоялась презентация проектов студентов первого курса нового института inVision U. Сообщение Выход за рамки институциональной критики или как прошла выставка первокурсников inVision U появились сначала на 98mag .",
     "source": "98mag",
     "url": "https://www.98mag.kz/gorod/vyhod-za-ramki-instituczionalnoj-kritiki-ili-kak-proshla-vystavka-pervokursnikov-invision-u-v-almaty-museum-of-arts/",
     "date": "24.12.2026",
@@ -338,6 +1028,16 @@
     "url": "https://tengrinews.kz/home-news/izyyatie-zemel-lrt-prodoljat-astane-novyiy-spisok-adresov-615927/",
     "date": "24.12.2026",
     "published_at": "2026-12-24T05:21:04+00:00"
+  },
+  {
+    "id": "rss3af031c9ef91364a",
+    "category": "Казахстан / ЦА",
+    "title": "«Нужно идти вперед, если хочешь стать первой и вписать себя в историю»: Софья Самоделкина — о пути к рекордам, доверии и сказке на льду",
+    "summary": "В преддверии Нового года на Almaty Arena оживет одна из самых знаменитых сказок Льюиса Кэрролла: 26 декабря здесь покажут шоу «Алиса в Стране чудес на льду». Главную роль исполнит казахстанская фигуристка Софья Самоделкина, для которой эта постановка станет дебютом в полноценном театральном спектакле. Накануне премьеры мы взяли у спортсменки интерв",
+    "source": "the-steppe.com",
+    "url": "https://the-steppe.com/steppe-select/sofja-samodelkina",
+    "date": "24.12.2026",
+    "published_at": "2026-12-24T05:00:00+00:00"
   },
   {
     "id": "rssef117bac190e4605",
@@ -9918,805 +10618,5 @@
     "url": "https://tengrinews.kz/kazakhstan_news/sud-delu-olesi-keksel-talgata-tatubaeva-proydet-almatyi-615476/",
     "date": "17.12.2026",
     "published_at": "2026-12-17T15:07:49+00:00"
-  },
-  {
-    "id": "rss0799b20b8364e155",
-    "category": "Казахстан / Новости",
-    "title": "20:00, 17 Декабря 2026 Mercedes за 62,6 млн теңге, проходящий по делу о хищениях в Air Astana, выставили на торги в Алматы",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/mercedes-za626mln-tenge-prohodyashiy-podelu-ohisheniyah-vair-astana-vistavili-na-04283448",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T15:00:00+00:00"
-  },
-  {
-    "id": "rssec2bdda86c8e58c5",
-    "category": "Казахстан / Новости",
-    "title": "19:49, 17 Декабря 2026 Свалки ликвидировали на бумаге, саженцы закупали по завышенным ценам: нарушения программы «Таза Қазақстан» выявили в Жамбылской области",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/svalki-likvidirovali-na-bumage-sazhentsi-zakupali-po-zavishennim-tsenam-narushen-2b09235b",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T14:49:00+00:00"
-  },
-  {
-    "id": "rss8c8e2e6d041e72ba",
-    "category": "Казахстан / Новости",
-    "title": "Фотографии пропавших детей в посылках из Китая: кто и зачем их вкладывает",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/curious/kazahstanets-nashl-trevojnuyu-broshyuru-posyilke-kitaya-eto-615455/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T14:45:58+00:00"
-  },
-  {
-    "id": "rss0c0cb7479dc1475a",
-    "category": "Казахстан / Новости",
-    "title": "19:43, 17 Декабря 2026 Как меняется Кызылорда: новые дороги и спортивные объекты в программе «Народная стройка»",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/ot-tranzitnih-probok-do-sportivnih-pobed-kak-menyaetsya-kizilorda-e7cae353",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T14:43:00+00:00"
-  },
-  {
-    "id": "rssad08fb1c946c2302",
-    "category": "Казахстан / Новости",
-    "title": "19:38, 17 Декабря 2026 Казахстанские дзюдоисты узнали первых соперников на турнире Masters в Душанбе",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/kazahstanskie-dzyudoisti-uznali-pervih-sopernikov-naturnire-masters-vdushanbe-5f52b45a",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T14:38:00+00:00"
-  },
-  {
-    "id": "rss23622828a86227ab",
-    "category": "Казахстан / Новости",
-    "title": "19:27, 17 Декабря 2026 Казахстан и Малайзия намерены расширить торговлю и инвестиционное сотрудничество",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/kazahstan-i-malayziya-namereni-rasshirit-torgovlyu-i-investitsionnoe-sotrudniche-4176fda8",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T14:27:00+00:00"
-  },
-  {
-    "id": "rss265030a3ab3a20d5",
-    "category": "Казахстан / Новости",
-    "title": "19:18, 17 Декабря 2026 Вице-Президент РК провел совещание по вопросам реализации инициатив Главы государства в рамках ЮНЕСКО и ИСЕСКО",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/vitse-prezident-rk-provel-soveshanie-po-voprosam-realizatsii-initsiativ-glavi-go-53ee3670",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T14:18:00+00:00"
-  },
-  {
-    "id": "rss9cb42a14b611b304",
-    "category": "Казахстан / Новости",
-    "title": "19:17, 17 Декабря 2026 Разработан проект календаря Казахстанской футбольной Премьер-лиги на 2027 год",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/razrabotan-proekt-kalendarya-kazahstanskoy-futbolnoy-premer-ligi-na-2027-god-bc5f6094",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T14:17:00+00:00"
-  },
-  {
-    "id": "rsscc05f39ff3d69a8e",
-    "category": "Казахстан / Новости",
-    "title": "19:08, 17 Декабря 2026 Названа самая дорогая компания индустрии моды в Европе",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/nazvana-samaya-dorogaya-kompaniya-industrii-modi-v-evrope-087772cf",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T14:08:00+00:00"
-  },
-  {
-    "id": "tgaf8f6c5a0d8a9082bd",
-    "category": "Музыка / Рэп",
-    "title": "🐐 Eminem официально стал ПЕРВЫМ хип-хоп артистом в истории, который преодолел отметку в 400 млн проданных копий!",
-    "summary": "🐐 Eminem официально стал ПЕРВЫМ хип-хоп артистом в истории, который преодолел отметку в 400 млн проданных копий! \nКроме того, Эм остаётся единственным рэпером, у которого выходили платиновые альбомы четыре десятилетия подряд: в 1990-х, 2000-х, 2010-х и 2020-х.\nНа фоне этих рекордов 50 Cent решил напомнить всем, на что способен его давний друг, и заодно подогрел интерес к его новому альбому:\nLOL 😆 Я смеюсь, когда люди делают вид, будто он не тот, кем является. Новый альбом Эма просто безумный. 👀 Вы офигеете, когда услышите эту хрень! 🤦‍♂️\nЖдёте новый альбом Эма? ❤️/👎\n🥤QuickNRap",
-    "source": "Quick N Rapp",
-    "url": "https://t.me/quicknrapp/31635",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T14:05:32+00:00"
-  },
-  {
-    "id": "rss8ae2be100409e305",
-    "category": "Казахстан / Новости",
-    "title": "18:59, 17 Декабря 2026 Кто будет подавать декларацию при покупках на зарубежных маркетплейсах",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/kto-budet-podavat-deklaratsiyu-pri-pokupkah-na-zarubezhnih-marketpleysah-4c8a02b2",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T13:59:00+00:00"
-  },
-  {
-    "id": "rsse63ba240a2325293",
-    "category": "Казахстан / Новости",
-    "title": "Нейросеть научилась угадывать пароли смартфонов по видео",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/healthy/neyroset-nauchilas-ugadyivat-paroli-smartfonov-po-video-615447/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T13:49:31+00:00"
-  },
-  {
-    "id": "rss8cb7aa255c5a30f2",
-    "category": "Казахстан / Новости",
-    "title": "18:48, 17 Декабря 2026 Новогодняя елка из леса может обойтись жителям ВКО почти в 13 млн теңге",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/novogodnyaya-elka-izlesa-mozhet-oboytis-zhitelyam-vko-pochti-v13mln-tenge-d3c2b41b",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T13:48:00+00:00"
-  },
-  {
-    "id": "rssceb8531f303746fe",
-    "category": "Казахстан / Новости",
-    "title": "18:39, 17 Декабря 2026 Создано приложение для обмена сообщениями без интернета или Bluetooth",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/sozdano-prilozhenie-dlyaobmena-soobsheniyami-bezinterneta-ilibluetooth-4b01eb03",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T13:39:00+00:00"
-  },
-  {
-    "id": "rssf857bd9ff3957e0c",
-    "category": "Казахстан / Новости",
-    "title": "Названы лучшие кухни мира в 2026 году — на каком месте Казахстан",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/my-country/nazvanyi-luchshie-kuhni-mira-2026-godu-kakom-meste-kazahstan-615472/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T13:38:40+00:00"
-  },
-  {
-    "id": "rss6fd7895041b4cb03",
-    "category": "Казахстан / Новости",
-    "title": "18:33, 17 Декабря 2026 Всебелорусское народное собрание отмечает 30-летие",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/vsebelorusskoe-narodnoe-sobranie-otmechaet-30-letie-5b3f83dc",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T13:33:00+00:00"
-  },
-  {
-    "id": "rssd45e8337cc635a36",
-    "category": "Казахстан / Новости",
-    "title": "18:30, 17 Декабря 2026 Контрафактные батарейки на сумму свыше 8 млн теңге изъяли в Алматы",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/kontrafaktnie-batareyki-nasummu-svishe-8mln-tenge-izyali-valmati-1fa07762",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T13:30:00+00:00"
-  },
-  {
-    "id": "rssbf86705ccfefd18f",
-    "category": "Казахстан / Новости",
-    "title": "18:21, 17 Декабря 2026 Ирак продлил блокировку Telegram на неопределенный срок",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/irak-prodlil-blokirovku-telegram-naneopredelenniy-srok-26addd53",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T13:21:00+00:00"
-  },
-  {
-    "id": "rss2ef4e7e429748f50",
-    "category": "Казахстан / Новости",
-    "title": "18:12, 17 Декабря 2026 Лечение и отдых зимой: какие программы предлагает санаторий «Оқжетпес»",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/lechenie-i-otdih-zimoy-kakie-programmi-predlagaet-sanatoriy-okzhetpes-605cdb31",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T13:12:00+00:00"
-  },
-  {
-    "id": "rss22afca97e1908cab",
-    "category": "Казахстан / Новости",
-    "title": "Мошеннические звонки, наркотики и ОПГ: Токаев принял главу МВД",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/moshennicheskie-zvonki-narkotiki-opg-tokaev-prinyal-glavu-615474/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T13:06:35+00:00"
-  },
-  {
-    "id": "rss5f3e03539f6ad0b9",
-    "category": "Казахстан / Новости",
-    "title": "18:06, 17 Декабря 2026 Еще семь коллекторских агентств прекратят деятельность в Казахстане",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/eshe-sem-kollektorskih-agentstv-prekratyat-deyatelnost-vkazahstane-bc6a2aa7",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T13:06:00+00:00"
-  },
-  {
-    "id": "rss621437535c9e6e74",
-    "category": "Казахстан / Новости",
-    "title": "Audi научит автомобили читать мысли водителей ведь это совсем не жутко",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/autonews/audi-nauchit-avtomobili-chitat-myisli-voditeley-eto-ne-jutko-615418/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T13:01:23+00:00"
-  },
-  {
-    "id": "rssb4f5bf45d3541396",
-    "category": "Казахстан / ЦА",
-    "title": "Bvlgari откроет ювелирную мастерскую Laboratorio Bvlgari в Риме",
-    "summary": "Bvlgari объявил об открытии Laboratorio Bvlgari — новой мастерской высокого ювелирного искусства в Риме. К 2028 году в обновленном здании района EUR впервые соберутся дизайнеры, мастера, архивы и выставочные залы бренда. Рассказываем о новой мастерской в нашем материале. Что будет внутри мастерской Открытие новой мастерской высокого ювелирного иску",
-    "source": "the-steppe.com",
-    "url": "https://the-steppe.com/kultura/bvlgari-otkroyet-yuvyeleernuyu-mastyerskuyu-laboratorio-bvlgari-v-reemye",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T13:00:00+00:00"
-  },
-  {
-    "id": "rssc03b5bd6a6b07c67",
-    "category": "Казахстан / Новости",
-    "title": "18:00, 17 Декабря 2026 AliExpress, Temu и Pinduoduo: как изменятся правила покупок для казахстанцев в 2027 году",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/aliexpress-temu-i-pinduoduo-kak-izmenyatsya-pravila-pokupok-dlya-kazahstantsev-v-d1cfd0d2",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T13:00:00+00:00"
-  },
-  {
-    "id": "rss003a2ef5ed3e2181",
-    "category": "Казахстан / Новости",
-    "title": "17:58, 17 Декабря 2026 Армения с 1 января запретит продажу пластиковых пакетов и одноразовой посуды",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/armeniya-s1yanvarya-zapretit-prodazhu-plastikovih-paketov-iodnorazovoy-posudi-9fb2b0e0",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T12:58:00+00:00"
-  },
-  {
-    "id": "rss3f1813bcfdb914b6",
-    "category": "Казахстан / Новости",
-    "title": "17:53, 17 Декабря 2026 Капитальный ремонт на Тенгизе и Кашагане запланировали на лето 2027 года",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/kapitalniy-remont-natengize-ikashagane-zaplanirovali-naleto-2027-goda-64cadd2e",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T12:53:00+00:00"
-  },
-  {
-    "id": "rss3b64d65b95fc305c",
-    "category": "Казахстан / Новости",
-    "title": "В Казахстане живут “американки“: откуда они взялись и сколько их сейчас",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/my-country/kazahstane-jivut-amerikanki-otkuda-vzyalis-skolko-seychas-615467/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T12:42:59+00:00"
-  },
-  {
-    "id": "rss4c4b9910a0349f85",
-    "category": "Казахстан / ЦА",
-    "title": "В горах Алматы обустроили новый маршрут к БАО",
-    "summary": "В Алматы завершили благоустройство пешеходного маршрута «Мәрмәр», который ведёт к Большому Алматинскому озеру. На тропе протяжённостью 5,3 километра появились лестницы, смотровые площадки и места для отдыха. Сообщение В горах Алматы обустроили новый маршрут к БАО появились сначала на 98mag .",
-    "source": "98mag",
-    "url": "https://www.98mag.kz/gorod/v-gorah-almaty-obustroili-novyj-marshrut-k-bao/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T12:28:00+00:00"
-  },
-  {
-    "id": "rsse3973276a585be80",
-    "category": "Казахстан / Новости",
-    "title": "Странные мужчины у окон женского общежития в Алматы: кого нашла полиция",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/strannyie-mujchinyi-okon-jenskogo-obschejitiya-almatyi-kogo-613950/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T12:27:00+00:00"
-  },
-  {
-    "id": "rssc5df050feeeb70f6",
-    "category": "Казахстан / Новости",
-    "title": "В Актюбинской области запустили новую ветроэлектростанцию",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/aktyubinskoy-oblasti-zapustili-novuyu-vetroelektrostantsiyu-615466/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T12:06:06+00:00"
-  },
-  {
-    "id": "tg3c77e198726864099e",
-    "category": "Музыка / Рэп",
-    "title": "😭 Drake платит девушке, чтобы она говорила с ним на итальянском перед азартными играми.",
-    "summary": "😭 Drake платит девушке, чтобы она говорила с ним на итальянском перед азартными играми.\nЯ плачу ей за то, чтобы она красиво говорила со мной на итальянском и помогала мне настроиться\n🥤QuickNRap",
-    "source": "Quick N Rapp",
-    "url": "https://t.me/quicknrapp/31633",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T12:04:20+00:00"
-  },
-  {
-    "id": "rsscb63bc55cfb602f1",
-    "category": "Казахстан / Новости",
-    "title": "Блогеры на дорогих авто взялись ремонтировать ямы — насколько это законно",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/curious/blogeryi-dorogih-avto-vzyalis-remontirovat-yamyi-naskolko-615414/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T11:56:45+00:00"
-  },
-  {
-    "id": "rss336bfd9bccc48a52",
-    "category": "Казахстан / Новости",
-    "title": "Заказы с Temu, AliExpress и Pinduoduo подорожают: сколько придётся доплачивать казахстанцам",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/zakazyi-temu-aliexpress-podorojayut-skolko-pridtsya-615460/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T11:56:14+00:00"
-  },
-  {
-    "id": "rsscf343c7d026714dc",
-    "category": "Казахстан / Новости",
-    "title": "Жених с выдуманной историей: казахстанец оставил семью девушки с кредитами на миллионы",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/jenih-vyidumannoy-istoriey-kazahstanets-ostavil-semyu-615464/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T11:50:42+00:00"
-  },
-  {
-    "id": "rssa0c9e34a57b61fa1",
-    "category": "Казахстан / ЦА",
-    "title": "FlyArystan запустит прямые рейсы из Актау в Тбилиси",
-    "summary": "Казахстанский лоукостер FlyArystan откроет новое международное направление: с 31 марта 2027 года пассажиры смогут летать напрямую из Актау в Тбилиси. Рейсы будут выполняться дважды в неделю. Сообщение FlyArystan запустит прямые рейсы из Актау в Тбилиси появились сначала на 98mag .",
-    "source": "98mag",
-    "url": "https://www.98mag.kz/likbez/flyarystan-zapustit-pryamye-rejsy-iz-aktau-v-tbilisi/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T11:28:00+00:00"
-  },
-  {
-    "id": "rsse70c32b27dddd7ba",
-    "category": "Казахстан / Новости",
-    "title": "Второй раз за неделю: на Шымбулаке снова остановилась канатная дорога",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/vtoroy-za-nedelyu-shyimbulake-snova-ostanovilas-kanatnaya-615462/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T11:19:00+00:00"
-  },
-  {
-    "id": "rssccb476c871adab2d",
-    "category": "Казахстан / Новости",
-    "title": "От новых заводов до школ: какие объекты открыли в Алматы",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/ot-novyih-zavodov-do-shkol-kakie-obyektyi-otkryili-v-almatyi-615449/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T11:05:00+00:00"
-  },
-  {
-    "id": "rssa55f4d42e3dbd774",
-    "category": "Казахстан / ЦА",
-    "title": "5 привычек, которые спасут ваши финансы в 2027 году",
-    "summary": "Пока мы загадываем желания и составляем списки планов на январь, стоит добавить в них еще один важный пункт — финансовое спокойствие. В рамках Степного виш-листа мы поговорили с финансистом и основателем STEPPE Finance Арманом Кусаиновым о полезных денежных привычках. Делимся рекомендациями, которые помогут легче копить и увереннее управлять бюджет",
-    "source": "the-steppe.com",
-    "url": "https://the-steppe.com/business/5-preevichyek-kotoriye-spasut-feenansi-2027",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T11:00:00+00:00"
-  },
-  {
-    "id": "rss9e08d9717e42fa3a",
-    "category": "Казахстан / ЦА",
-    "title": "5 финансовых привычек, которые спасут бюджет после новогодних трат",
-    "summary": "Пока мы загадываем желания и составляем списки планов на январь, стоит добавить в них еще один важный пункт — финансовое спокойствие. В рамках Степного виш-листа мы поговорили с финансистом и основателем STEPPE Finance Арманом Кусаиновым о полезных денежных привычках. Делимся рекомендациями, которые помогут легче копить и увереннее управлять бюджет",
-    "source": "the-steppe.com",
-    "url": "https://the-steppe.com/business/5feenansovihprevichek-kotoriespasutbyudzhyet",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T11:00:00+00:00"
-  },
-  {
-    "id": "rssef9a6d8e0b052c9f",
-    "category": "Казахстан / Новости",
-    "title": "Сначала мужа, теперь жену: казахстанку экстрадировали из Грузии по делу о наркотиках",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/crime/snachala-muja-jenu-kazahstanku-ekstradirovali-gruzii-delu-615459/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T10:54:37+00:00"
-  },
-  {
-    "id": "tg922e7d098e505e64ee",
-    "category": "Музыка / Рэп",
-    "title": "😎 Lil Uzi Vert вечно молодой",
-    "summary": "😎 Lil Uzi Vert вечно молодой \nАртист поделился новыми фото с подписью:\nНу зачем он сделал меня таким стильным? 🪽 🪖 🦋 😡\n🥤QuickNRap",
-    "source": "Quick N Rapp",
-    "url": "https://t.me/quicknrapp/31629",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T10:46:45+00:00"
-  },
-  {
-    "id": "rss12f31ca956872e78",
-    "category": "Казахстан / Новости",
-    "title": "Самолет совершил экстренную посадку из-за пассажира и его жены",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/around-the-world/samolet-sovershil-ekstrennuyu-posadku-iz-za-passajira-ego-615442/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T10:27:10+00:00"
-  },
-  {
-    "id": "rssdffa240d7d76d8e8",
-    "category": "Казахстан / Новости",
-    "title": "Поставил друга на крышу и устроил дрифт: в Семее наказали 19-летнего гонщика",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/autonews/postavil-druga-kryishu-ustroil-drift-semee-nakazali-19-615458/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T10:24:41+00:00"
-  },
-  {
-    "id": "rss5691430ec2048e09",
-    "category": "Казахстан / Новости",
-    "title": "Руководство “Казахмыса“ обсудило с работниками итоги года и планы",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/rukovodstvo-kazahmyisa-obsudilo-rabotnikami-itogi-goda-615444/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T10:10:00+00:00"
-  },
-  {
-    "id": "rsse4c385c8e6b03b56",
-    "category": "Казахстан / ЦА",
-    "title": "The Neighbourhood дадут второй концерт в Алматы",
-    "summary": "Американская рок-группа The Neighbourhood выступит в Алматы с дополнительным концертом 26 июля 2027 года. Шоу пройдёт на Центральном стадионе. Вторую дату добавили после того, как билеты на первое выступление, запланированное на 25 июля, полностью распродали за несколько часов. Сообщение The Neighbourhood дадут второй концерт в Алматы появились сна",
-    "source": "98mag",
-    "url": "https://www.98mag.kz/gorod/the-neighbourhood-dadut-vtoroj-konczert-v-almaty/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T10:02:58+00:00"
-  },
-  {
-    "id": "rssc16acee74cf19f74",
-    "category": "Казахстан / ЦА",
-    "title": "Adidas организовал зимний outdoor-лагерь в горах Алматы",
-    "summary": "В альплагере Туюк-Су 13 и 14 декабря прошёл однодневный outdoor-проект adidas. Вместо привычного гостиничного отдыха участникам предложили зимний хайкинг, посещение замёрзшего водопада и наблюдение за метеорным потоком Геминиды. Сообщение Adidas организовал зимний outdoor-лагерь в горах Алматы появились сначала на 98mag .",
-    "source": "98mag",
-    "url": "https://www.98mag.kz/gorod/adidas-organizoval-zimnij-outdoor-lager-v-gorah-almaty/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T10:00:45+00:00"
-  },
-  {
-    "id": "rssf5bfdd5aadc66f53",
-    "category": "Казахстан / Новости",
-    "title": "Зять привёл домой другую женщину - казахстанец приехал разбираться и оказался в суде",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/zyat-privl-domoy-druguyu-jenschinu-kazahstanets-priehal-615457/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T09:56:56+00:00"
-  },
-  {
-    "id": "rss39a66dade72d5322",
-    "category": "Казахстан / Новости",
-    "title": "Большая дипломатия и большие деньги: подведены итоги визита Токаева в Майами",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/bolshaya-diplomatiya-bolshie-dengi-podvedenyi-itogi-vizita-615453/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T09:34:03+00:00"
-  },
-  {
-    "id": "rss9f06662e5d5863a9",
-    "category": "Казахстан / Новости",
-    "title": "Спор из-за очереди на АЗС в Астане закончился уголовным наказанием",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/autonews/spor-iz-za-ocheredi-azs-astane-zakonchilsya-ugolovnyim-615451/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T09:28:51+00:00"
-  },
-  {
-    "id": "tg95aa7675275f67adc4",
-    "category": "Музыка / Рэп",
-    "title": "🦉 Drake обратился к фанатам с напутственными словами перед Рождеством и Новым годом",
-    "summary": "🦉 Drake обратился к фанатам с напутственными словами перед Рождеством и Новым годом \nЯ знаю, каково это — пережить плохой год. Если 2026-й был не твоим годом, я хочу, чтобы ты проявил терпение и дисциплину.\nЕсли этот год сложился не так, как ты хотел, ты просто обязан войти в следующий год с открытым сердцем и разумом. Не позволяй негативу и сомнениям поглотить тебя. Не лишай себя радости жизни.\nЯ молюсь о том, чтобы 2027 год стал лучшим в твоей жизни. Для меня самого этот год стал лучшим в жизни.\n🥤QuickNRap",
-    "source": "Quick N Rapp",
-    "url": "https://t.me/quicknrapp/31628",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T09:19:02+00:00"
-  },
-  {
-    "id": "rsscb1477e430346b63",
-    "category": "Казахстан / Новости",
-    "title": "Двадцать лет на Лондонской бирже: как Halyk укреплял свои позиции",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/dvadtsat-let-londonskoy-birje-halyk-ukreplyal-svoi-pozitsii-615432/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T09:17:46+00:00"
-  },
-  {
-    "id": "rss58d38bd585e0acca",
-    "category": "Казахстан / Новости",
-    "title": "Когда отступят морозы? Астану и Алматы ждёт заметное потепление",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/otstupyat-morozyi-astanu-almatyi-jdt-zametnoe-poteplenie-615450/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T09:17:09+00:00"
-  },
-  {
-    "id": "rssc29bfa24f46fd929",
-    "category": "Казахстан / Новости",
-    "title": "10 самых ожидаемых фильмов 2027 года: что посмотреть в кино",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kino-life/10-samyih-ojidaemyih-filmov-2027-goda-chto-posmotret-v-kino-615243/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T09:11:42+00:00"
-  },
-  {
-    "id": "rss5b19cdf12d7c4200",
-    "category": "Казахстан / Новости",
-    "title": "Карагандинцы показали, чем им приходится дышать: соцсети заполнили фото",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/karagandintsyi-pokazali-im-prihoditsya-dyishat-sotsseti-615431/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T09:10:43+00:00"
-  },
-  {
-    "id": "rss6965ca15111e6cf5",
-    "category": "Казахстан / Новости",
-    "title": "Грузовик сгорел во время заправки в Караганде - пожар попал на видео",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/gruzovik-sgorel-vremya-zapravki-karagande-pojar-popal-video-615448/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T09:02:41+00:00"
-  },
-  {
-    "id": "rss423fcd369bd54d8b",
-    "category": "Казахстан / ЦА",
-    "title": "Мозаика в «Афише», павильон в Венеции и ужин в музее: как Sansi отметил 25-летие",
-    "summary": "Sansi Group, мультибрендовый ювелирный холдинг, в 2026 году отметил 25-летие. Этот год он провел рядом с теми, кто создает вещи своими руками: художниками, мастерами и ювелирами. Редакция STEPPE собрала истории о том, как корпоративная поддержка превращается в искусство, которое можно увидеть, потрогать и унести с собой. Новогодние подарки, расписа",
-    "source": "the-steppe.com",
-    "url": "https://the-steppe.com/kultura/kak-yuvyeleerniyi-holdeeng-sansi-otmyeteel-25-lyeteeye",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T09:00:00+00:00"
-  },
-  {
-    "id": "rss6560b0c6725a7c7c",
-    "category": "Казахстан / Новости",
-    "title": "13:54, 17 Декабря 2026 Почти полмиллиона архивных дел перешли в «цифру» в Костанайской области",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/pochti-polmilliona-arhivnih-del-pereshli-vtsifru-vkostanayskoy-oblasti-e442b8f9",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T08:54:00+00:00"
-  },
-  {
-    "id": "rssd7f5f4a5d0a2c15d",
-    "category": "Казахстан / Новости",
-    "title": "13:45, 17 Декабря 2026 Япония намерена добывать редкоземельные металлы со дна Тихого океана",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/yaponiya-namerena-dobivat-redkozemelnie-metalli-sodna-tihogo-okean-7a4d1760",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T08:45:00+00:00"
-  },
-  {
-    "id": "rss79453505638836a7",
-    "category": "Казахстан / Новости",
-    "title": "13:42, 17 Декабря 2026 Пчеловодам в Казахстане планируют выделять земли для размещения пасек",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/pchelovodam-vkazahstane-planiruyut-videlyat-zemli-dlyarazmesheniya-pasek-ae0f915d",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T08:42:00+00:00"
-  },
-  {
-    "id": "rss0ef53e607508a768",
-    "category": "Казахстан / Новости",
-    "title": "13:40, 17 Декабря 2026 14 новых объектов появятся в Карагандинской области по проекту «Народная стройка»",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/14-novih-obektov-poyavyatsya-vkaragandinskoy-oblasti-poproektu-narodnaya-stroyka-d4df95bd",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T08:40:00+00:00"
-  },
-  {
-    "id": "rss09d936bed3c0cb2c",
-    "category": "Казахстан / ЦА",
-    "title": "От Кавказской войны до дзен-буддизма: чем вдохновлён мир «Дюны»",
-    "summary": "В прокат вышла «Дюна: Часть третья» Дени Вильнёва — экранизация романа «Мессия Дюны» Фрэнка Герберта — о последствиях правления императора Пола Атрейдеса, заговорах и священной войне. Камилла Асхат рассказывает, как история колониализма, исламская эсхатология, экологические исследования и американская политическая культура повлияли на создание одно",
-    "source": "98mag",
-    "url": "https://www.98mag.kz/kultura/ot-kavkazskoj-vojny-do-dzen-buddizma-chem-vdohnovlyon-mir-dyuny/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T08:39:18+00:00"
-  },
-  {
-    "id": "rssbb625b2765418a01",
-    "category": "Казахстан / Новости",
-    "title": "13:33, 17 Декабря 2026 Казахстанский боксер Али Ахмедов стал чемпионом мира по боксу по версии IBO",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/kazahstanskiy-bokser-ali-ahmedov-stal-chempionom-mira-poboksu-poversii-ibo-7360806c",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T08:33:00+00:00"
-  },
-  {
-    "id": "rssfd48f983e81b7e49",
-    "category": "Казахстан / Новости",
-    "title": "13:23, 17 Декабря 2026 Более 100 нотариусов проверит Минюст Казахстана в 2027 году",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/bolee-100-notariusov-proverit-minyust-kazahstana-v-2027-godu-3185d37e",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T08:23:00+00:00"
-  },
-  {
-    "id": "rss92f5415012c6c56f",
-    "category": "Казахстан / Новости",
-    "title": "13:20, 17 Декабря 2026 Карьера с продолжением: почему казахстанские специалисты возвращаются из-за рубежа",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/karera-s-prodolzheniem-pochemu-kazahstanskie-spetsialisti-vozvrashayutsya-domoy-b16af02c",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T08:20:00+00:00"
-  },
-  {
-    "id": "rssa39f95cb0fc87a33",
-    "category": "Казахстан / Новости",
-    "title": "Минобороны расследует гибель срочника в Актюбинской области – найдена предсмертная записка",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/minoboronyi-rassleduet-gibel-srochnika-aktyubinskoy-oblasti-615445/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T08:15:07+00:00"
-  },
-  {
-    "id": "rssc81dd0113a8e1003",
-    "category": "Казахстан / Новости",
-    "title": "13:14, 17 Декабря 2026 Пункт пропуска «Капланбек» на границе Казахстана и Узбекистана откроют для грузовиков",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/punkt-propuska-kaplanbek-na-granitse-kazahstana-i-uzbekistana-otkroyut-dlya-gruz-c21ada6f",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T08:14:00+00:00"
-  },
-  {
-    "id": "rsse452ffa121c0e60e",
-    "category": "Казахстан / Новости",
-    "title": "13:05, 17 Декабря 2026 Более 3 тысяч соцработников в Казахстане прошли проверку профессиональных навыков",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/bolee-3-tisyach-sotsrabotnikov-v-kazahstane-proshli-proverku-professionalnih-nav-fff0cb1f",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T08:05:00+00:00"
-  },
-  {
-    "id": "rssb12f44e1b90971db",
-    "category": "Казахстан / Новости",
-    "title": "Казахстан и Великобритания обсудили сотрудничество в сфере переработки отходов",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/kazahstan-velikobritaniya-obsudili-sotrudnichestvo-sfere-615421/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T08:03:00+00:00"
-  },
-  {
-    "id": "rss0c7c9be12cc85177",
-    "category": "Казахстан / Новости",
-    "title": "13:00, 17 Декабря 2026 35 лет Независимости: как Казахстан строил собственную экономику",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/35-let-nezavisimosti-kakkazahstan-stroil-sobstvennuyu-ekonomiku-133222b1",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T08:00:00+00:00"
-  },
-  {
-    "id": "rsse3a30c31c80a21f7",
-    "category": "Казахстан / Новости",
-    "title": "Астана попала в список 50 лучших туристических направлений мира на 2027 год",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/travel-notes/astana-popala-spisok-50-luchshih-turisticheskih-napravleniy-615441/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T07:59:14+00:00"
-  },
-  {
-    "id": "rss4c1a6acb83888598",
-    "category": "Казахстан / Новости",
-    "title": "12:56, 17 Декабря 2026 Калифорния экспериментально разрешила ранее запрещенные удары в ММА",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/kaliforniya-eksperimentalno-razreshila-ranee-zapreshennie-udari-v-mma-4c1d093a",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T07:56:00+00:00"
-  },
-  {
-    "id": "rssffbef91d7f0a3846",
-    "category": "Казахстан / Новости",
-    "title": "Спорткар осуждённого по делу о хищениях у FlyArystan выставили на торги в Алматы",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/autonews/sportkar-osujdnnogo-delu-hischeniyah-air-astana-vyistavili-615440/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T07:54:14+00:00"
-  },
-  {
-    "id": "rss2480e92acb049539",
-    "category": "Казахстан / Новости",
-    "title": "12:49, 17 Декабря 2026 Четыре двойни и одна тройня родились в Казахстане в День Независимости",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/chetire-dvoyni-i-odna-troynya-rodilis-v-kazahstane-v-den-nezavisimosti-eb7b75d3",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T07:49:00+00:00"
-  },
-  {
-    "id": "rssacc7112993668492",
-    "category": "Казахстан / ЦА",
-    "title": "Doechii ответила на судебный иск Gotye",
-    "summary": "Американская рэперка Doechii прокомментировала судебный иск австралийского музыканта Gotye, который требует не менее 10 миллионов долларов за использование семпла его хита «Somebody That I Used to Know» в песне «Anxiety». Артистка и её лейбл Top Dawg Entertainment утверждают, что заранее получили письменное разрешение на использование композиции, а",
-    "source": "98mag",
-    "url": "https://www.98mag.kz/kultura/doechii-otvetila-na-sudebnyj-isk-gotye/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T07:47:34+00:00"
-  },
-  {
-    "id": "rss3f90c3ada23d3d46",
-    "category": "Казахстан / Новости",
-    "title": "12:47, 17 Декабря 2026 Сети с почти 60-летним сроком эксплуатации заменяют в Конаеве",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/seti-s-pochti-60-letnim-srokom-ekspluatatsii-zamenyayut-v-konaeve-38b34a5f",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T07:47:00+00:00"
-  },
-  {
-    "id": "rssc8f337cf488d2088",
-    "category": "Казахстан / Новости",
-    "title": "12:42, 17 Декабря 2026 Новые инвестиции и технологическое партнерство — эксперт о результатах участия Казахстана в G20",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/novie-investitsii-itehnologicheskoe-partnerstvo-ekspert-orezultatah-uchastiya-ka-306e0018",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T07:42:00+00:00"
-  },
-  {
-    "id": "rss597c79853c3fb251",
-    "category": "Казахстан / Новости",
-    "title": "12:40, 17 Декабря 2026 Трамп наложил вето на законопроект о раскрытии материалов дела Эпштейна",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/tramp-nalozhil-veto-na-zakonoproekt-o-raskritii-materialov-dela-epshteyna-0cb93f37",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T07:40:00+00:00"
-  },
-  {
-    "id": "rss12c4da4aec793ec6",
-    "category": "Казахстан / Новости",
-    "title": "12:39, 17 Декабря 2026 Срочник умер в воинской части Актюбинского гарнизона: что известно",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/srochnik-umer-vvoinskoy-chasti-aktyubinskogo-garnizona-chto-izvestno-0862ab06",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T07:39:00+00:00"
-  },
-  {
-    "id": "rss1538d02f904b3d16",
-    "category": "Казахстан / Новости",
-    "title": "12:38, 17 Декабря 2026 Как помогают диким животным в национальном парке «Алтын-Эмель»",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/kakpomogayut-dikim-zhivotnim-vnatsionalnom-parke-altin-emel-1d43a775",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T07:38:00+00:00"
-  },
-  {
-    "id": "rss824fbd7bea2bf552",
-    "category": "Казахстан / Новости",
-    "title": "Apple столкнулась с проблемой из-за Vision Pro",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/curious/apple-stolknulas-s-problemoy-iz-za-vision-pro-615427/",
-    "date": "17.12.2026",
-    "published_at": "2026-12-17T07:37:50+00:00"
   }
 ]
