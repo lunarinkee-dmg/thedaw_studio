@@ -1,5 +1,285 @@
 [
   {
+    "id": "rssef778ec45df3c0fd",
+    "category": "Казахстан / Новости",
+    "title": "09:10, 28 Декабря 2026 Новые производственные, культурные и спортобъекты открылись в Казахстане",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/novie-proizvodstvennie-kulturnie-isportobekti-otkrilis-vkazahstane-4743110c",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T04:10:00+00:00"
+  },
+  {
+    "id": "rss28d265db6ef588bd",
+    "category": "Казахстан / Новости",
+    "title": "09:09, 28 Декабря 2026 Жумабек Хасенов назначен заместителем министра обороны Казахстана",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/zhumabek-hasenov-naznachen-zamestitelem-ministra-oboroni-kazahstana-d0b487aa",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T04:09:00+00:00"
+  },
+  {
+    "id": "rssed3d0a438b02a242",
+    "category": "Казахстан / Новости",
+    "title": "Токаев сменил заместителя министра обороны",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/tokaev-smenil-zamestitelya-ministra-oboronyi-616151/",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T04:04:33+00:00"
+  },
+  {
+    "id": "rss9d9ad3745a71cb4f",
+    "category": "Казахстан / Новости",
+    "title": "09:02, 28 Декабря 2026 Аскар Мустабеков освобожден от должности замминистра обороны Казахстана",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/askar-mustabekov-osvobozhden-ot-dolzhnosti-zamministra-oboroni-kazahstana-c5c6d428",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T04:02:00+00:00"
+  },
+  {
+    "id": "rssb82165e4710149f1",
+    "category": "Казахстан / Новости",
+    "title": "09:00, 28 Декабря 2026 Год цифровизации и искусственного интеллекта: как ИИ меняет госуслуги, медицину и экономику Казахстана",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/ot-onlayn-uslug-k-ekonomike-iskusstvennogo-intellekta-kakim-stal-2026-god-dlya-t-c2c0c62e",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T04:00:00+00:00"
+  },
+  {
+    "id": "rssc19f786bec438c4e",
+    "category": "Казахстан / Новости",
+    "title": "08:50, 28 Декабря 2026 Снег и метели ожидаются на дорогах семи регионов Казахстана 28 декабря",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/sneg-i-meteli-ozhidayutsya-na-dorogah-semi-regionov-kazahstana-28-dekabrya-d7211f19",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T03:50:00+00:00"
+  },
+  {
+    "id": "rss21d4293385ec21cd",
+    "category": "Казахстан / Новости",
+    "title": "08:40, 28 Декабря 2026 Цены на бензин, дизель и автогаз в Казахстане",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/tseni-na-benzin-dizel-i-avtogaz-v-kazahstane-6a29d1e4",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T03:40:00+00:00"
+  },
+  {
+    "id": "rssd6580ff323a3c3d1",
+    "category": "Казахстан / Новости",
+    "title": "Новая Конституция, Курултай и не только: главные законы Казахстана в 2026 году",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/novaya-konstitutsiya-kurultay-ne-tolko-glavnyie-zakonyi-615949/",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T03:32:00+00:00"
+  },
+  {
+    "id": "rss3439046acba2d300",
+    "category": "Казахстан / Новости",
+    "title": "08:30, 28 Декабря 2026 Мировые цены на нефть на 28 декабря",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/mirovie-tseni-naneft-na28dekabrya-a2528fb9",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T03:30:00+00:00"
+  },
+  {
+    "id": "rss364e8ed93cc37513",
+    "category": "Казахстан / Новости",
+    "title": "08:20, 28 Декабря 2026 Курсы валют в обменниках Астаны, Алматы и Шымкента на 28 декабря",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/kursi-valyut-vobmennikah-astani-almati-ishimkenta-na28dekabrya-b1bce7fe",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T03:20:00+00:00"
+  },
+  {
+    "id": "rss34343ffe7ab563d7",
+    "category": "Казахстан / Новости",
+    "title": "NASA показало впечатляющий метеорный дождь над водопадом в Китае",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/curious/nasa-pokazalo-vpechatlyayuschiy-meteornyiy-dojd-vodopadom-616149/",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T03:15:00+00:00"
+  },
+  {
+    "id": "rss822d75bff602c716",
+    "category": "Казахстан / Новости",
+    "title": "08:10, 28 Декабря 2026 28 декабря. Календарь Казинформа «Дни рождения»",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/28-dekabrya-kalendar-kazinforma-dni-rozhdeniya-eb966c69",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T03:10:00+00:00"
+  },
+  {
+    "id": "rss8bfeda646fa1b471",
+    "category": "Казахстан / Новости",
+    "title": "Оформил страховку - не спеши выезжать: через сколько начинает действовать полис ОСГПО в Казахстане",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/tengriautouseful/oformil-strahovku-speshi-vyiezjat-skolko-nachinaet-616040/",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T03:02:00+00:00"
+  },
+  {
+    "id": "rss8dc706c95dc0598d",
+    "category": "Казахстан / Новости",
+    "title": "08:00, 28 Декабря 2026 Детсады, школы, колледжи: как изменилась жизнь педагогов и учащихся в Казахстане в 2026 году",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/detsadi-shkoli-kolledzhi-kakizmenilas-zhizn-pedagogov-iuchashihsya-vkazahstane-v-80735d77",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T03:00:00+00:00"
+  },
+  {
+    "id": "rssf9d57344721e2643",
+    "category": "Казахстан / Новости",
+    "title": "07:45, 28 Декабря 2026 Казахстанка строит карьеру в международной энергетической компании во Франции",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/kazahstanka-stroit-kareru-v-mezhdunarodnoy-energeticheskoy-kompanii-vo-frantsii-8a93b6ce",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T02:45:00+00:00"
+  },
+  {
+    "id": "rsse71d630b1ff1fe27",
+    "category": "Казахстан / Новости",
+    "title": "“В залоге у банка“. Что нужно знать о купле-продаже ипотечного жилья",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/home-news/v-zaloge-banka-nujno-znat-kuple-prodaje-ipotechnogo-jilya-616052/",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T02:33:00+00:00"
+  },
+  {
+    "id": "rss9d9be96364cb7588",
+    "category": "Казахстан / Новости",
+    "title": "07:29, 28 Декабря 2026 Европу предупреждают о риске зависимости от США и Китая в сфере ИИ",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/evropu-preduprezhdayut-oriske-zavisimosti-otssha-ikitaya-vsfere-ii-5fe427aa",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T02:29:00+00:00"
+  },
+  {
+    "id": "rssbdb2d623fb9b0e12",
+    "category": "Казахстан / Новости",
+    "title": "Куба заявила о готовности защищать суверенитет на фоне угроз президента США",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/world_news/kuba-zayavila-gotovnosti-zaschischat-suverenitet-fone-ugroz-616148/",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T02:20:00+00:00"
+  },
+  {
+    "id": "rsseb6058785caff6a9",
+    "category": "Казахстан / Новости",
+    "title": "07:00, 28 Декабря 2026 28 декабря. Календарь Казинформа «Даты. События»",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/28-dekabrya-kalendar-kazinforma-dati-sobitiya-0005c1f5",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T02:00:00+00:00"
+  },
+  {
+    "id": "rssa6f38a89b1c945ab",
+    "category": "Казахстан / Новости",
+    "title": "Развитие мозга важнее хорошей оценки. Как нейросети меняют казахстанских школьников",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/article/razvitie-mozga-vajnee-horoshey-otsenki-neyroseti-menyayut-4904/",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T01:32:00+00:00"
+  },
+  {
+    "id": "rss0f63801a39ed3c56",
+    "category": "Казахстан / Новости",
+    "title": "06:30, 28 Декабря 2026 Алматы, Талдыкорган и еще три города накроет грязный воздух",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/almati-taldikorgan-i-eshe-tri-goroda-nakroet-gryazniy-vozduh-146d7669",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T01:30:00+00:00"
+  },
+  {
+    "id": "rss9bb9a65ab5d760cb",
+    "category": "Казахстан / Новости",
+    "title": "Атаки в Ормузском проливе привели к масштабному загрязнению побережья Ирана — СМИ",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/world_news/ataki-ormuzskom-prolive-priveli-masshtabnomu-zagryazneniyu-616147/",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T01:25:00+00:00"
+  },
+  {
+    "id": "rss49750f860371f889",
+    "category": "Казахстан / Новости",
+    "title": "Провожаем старый год: с чем и с кем попрощался Казахстан в 2026-м",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/article/provojaem-staryiy-god-chem-s-kem-poproschalsya-kazahstan-4889/",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T01:05:00+00:00"
+  },
+  {
+    "id": "rssaafada6ba9561c2c",
+    "category": "Казахстан / Новости",
+    "title": "05:56, 28 Декабря 2026 От Луны до Антарктиды: какие научные открытия удивили мир в 2026 году",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/ot-luni-do-antarktidi-kakie-nauchnie-otkritiya-udivili-mir-v-2026-godu-4ea200fe",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T00:56:00+00:00"
+  },
+  {
+    "id": "rss7392e8c3bf127f82",
+    "category": "Казахстан / Новости",
+    "title": "От морозов до плюсовой температуры: какой будет погода в Казахстане 28 декабря",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/morozov-plyusovoy-temperaturyi-budet-pogoda-kazahstane-28-616146/",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T00:30:00+00:00"
+  },
+  {
+    "id": "rss3c73637d2cd22ecd",
+    "category": "Казахстан / Новости",
+    "title": "05:26, 28 Декабря 2026 Искусственные бриллианты подешевели на 95%: как Китай меняет рынок",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/iskusstvennie-brillianti-podesheveli-na-95-kak-kitay-menyaet-rinok-497b9a79",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T00:26:00+00:00"
+  },
+  {
+    "id": "rss9f2222e74571e32d",
+    "category": "Казахстан / Новости",
+    "title": "Гороскоп на сегодня: кому конец года принесет хорошие новости, а кому придется сделать непростой выбор",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/horoscopes/goroskop-segodnya-komu-konets-goda-prineset-horoshie-novosti-616143/",
+    "date": "28.12.2026",
+    "published_at": "2026-12-28T00:18:00+00:00"
+  },
+  {
+    "id": "rss5a8b451f98b73dd1",
+    "category": "Казахстан / Новости",
+    "title": "04:58, 28 Декабря 2026 Рекордное число банкротств в Бельгии: страна теряет 80 рабочих мест в день",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/rekordnoe-chislo-bankrotstv-v-belgii-strana-teryaet-80-rabochih-mest-v-den-5c52e1cc",
+    "date": "27.12.2026",
+    "published_at": "2026-12-27T23:58:00+00:00"
+  },
+  {
     "id": "rss050db047d6a3b22d",
     "category": "Казахстан / Новости",
     "title": "Цены на жильё в мире снижаются: названы страны с самым заметным падением",
@@ -10118,265 +10398,5 @@
     "url": "https://tengrinews.kz/kazakhstan_news/lengerskoe-zapuskaet-pp-fitnes-i-veganskoe-morojenoe-615436/",
     "date": "21.12.2026",
     "published_at": "2026-12-21T05:02:00+00:00"
-  },
-  {
-    "id": "rssfc69a9b881e8288a",
-    "category": "Казахстан / Новости",
-    "title": "Снег, дождь или мороз? Какой будет погода в Астане и Алматы на Новый год",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/sneg-dojd-moroz-budet-pogoda-astane-almatyi-novyiy-god-615642/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T04:13:19+00:00"
-  },
-  {
-    "id": "rss581177b1f0f8f807",
-    "category": "Казахстан / Новости",
-    "title": "Мурат Кабденов стал заместителем министра внутренних дел",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/murat-kabdenov-stal-zamestitelem-ministra-vnutrennih-del-615645/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T04:05:42+00:00"
-  },
-  {
-    "id": "rss8bf9d0025f951c69",
-    "category": "Казахстан / Новости",
-    "title": "Ержан Ибраев назначен заместителем министра обороны",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/erjan-ibraev-naznachen-zamestitelem-ministra-oboronyi-615644/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T04:02:23+00:00"
-  },
-  {
-    "id": "rssa42dda4d910a80f6",
-    "category": "Казахстан / Новости",
-    "title": "В Павлодаре появились 19 муралов, посвящённых истории и культуре региона",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/pavlodare-poyavilis-19-muralov-posvyaschnnyih-istorii-615434/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T04:02:00+00:00"
-  },
-  {
-    "id": "rssb78273b32512767a",
-    "category": "Казахстан / ЦА",
-    "title": "Какую технику HONOR выбрать для фото, учебы, тренировок и дома в 2026 году",
-    "summary": "В 2026 году HONOR расширил свою линейку продуктов в Казахстане: к смартфонам добавились планшеты, ноутбук, умные часы и бытовая техника. Среди новинок есть и телефон на 11 000 мА·ч, часы, которые держат заряд до 35 дней, а еще фен с двигателем на 120 000 оборотов в минуту. Редакция STEPPE разобрала главные новинки уходящего года и […]",
-    "source": "the-steppe.com",
-    "url": "https://the-steppe.com/steppe-select/kakuyu-tyehneeku-honor-v-2026-godu",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T04:00:00+00:00"
-  },
-  {
-    "id": "rss08664dde383c651e",
-    "category": "Казахстан / Новости",
-    "title": "“Январское“ оружие продолжают находить в Казахстане",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/yanvarskoe-orujie-prodoljayut-nahodit-v-kazahstane-615643/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T03:47:44+00:00"
-  },
-  {
-    "id": "rssd72df37176528240",
-    "category": "Казахстан / Новости",
-    "title": "В отдаленной точке Антарктиды нашли бюст Ленина, установленный 68 лет назад",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/around-the-world/otdalennoy-tochke-antarktidyi-nashli-byust-lenina-615640/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T03:29:57+00:00"
-  },
-  {
-    "id": "rssced6d9c7047e80fe",
-    "category": "Казахстан / Новости",
-    "title": "Мужчина похвастался перед девушками высокой зарплатой и лишился трех миллионов тенге",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/mujchina-pohvastalsya-devushkami-vyisokoy-zarplatoy-615641/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T03:06:12+00:00"
-  },
-  {
-    "id": "rssd7870b8fe1f2ae29",
-    "category": "Казахстан / Новости",
-    "title": "Можно ли пересекать стоп-линию, если светофор переключился на жёлтый?",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/tengriautouseful/li-peresekat-stop-liniyu-svetofor-pereklyuchilsya-jltyiy-615506/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T03:02:00+00:00"
-  },
-  {
-    "id": "rssa23fd578b214fbc0",
-    "category": "Казахстан / Новости",
-    "title": "Играть как Рыбакина. Почему Bank RBK поддерживает первую ракетку мира",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/article/igrat-ryibakina-pochemu-bank-rbk-podderjivaet-pervuyu-4866/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T03:00:00+00:00"
-  },
-  {
-    "id": "rss9af84f1478dd83bb",
-    "category": "Казахстан / Новости",
-    "title": "Ахалтекинская лошадь редкой масти из конюшни Токаева стала героиней испанского журнала",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/ahaltekinskaya-loshad-redkoy-masti-konyushni-tokaeva-stala-615639/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T02:44:24+00:00"
-  },
-  {
-    "id": "rss6be27c39eef3e3e9",
-    "category": "Казахстан / Новости",
-    "title": "1,5 миллиона за показ дома. Какие запреты для риелторов нужно ввести в Казахстане",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/tengri-home/article/15-milliona-pokaz-doma-kakie-zapretyi-rieltorov-nujno-vvesti-4784/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T02:33:00+00:00"
-  },
-  {
-    "id": "rss4ab7bde7b4753f63",
-    "category": "Казахстан / Новости",
-    "title": "07:26, 21 Декабря 2026 Морозы до −30 градусов отправили школьников Костанайской области на дистанционку",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/morozi-do-30-gradusov-pereveli-shkolnikov-na-distantsionku-v-kostanayskoy-oblast-3a4c1d3d",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T02:26:00+00:00"
-  },
-  {
-    "id": "rss45d6a6eec92f937c",
-    "category": "Казахстан / Новости",
-    "title": "Президент Бразилии объяснил, почему не встал при появлении Трампа на саммите G20",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/world_news/prezident-brazilii-obyyasnil-pochemu-vstal-poyavlenii-trampa-615638/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T02:15:10+00:00"
-  },
-  {
-    "id": "rssaa893a9036183987",
-    "category": "Казахстан / Новости",
-    "title": "50 квартир в подарок и миллиарды на социальные проекты: история BS Holding",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/tengri-home/article/50-kvartir-podarok-milliardyi-sotsialnyie-proektyi-istoriya-4872/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T02:00:00+00:00"
-  },
-  {
-    "id": "rssbc266d47ebae6f55",
-    "category": "Казахстан / Новости",
-    "title": "07:00, 21 Декабря 2026 21 декабря. Календарь Казинформа «Даты. События»",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/21-dekabrya-kalendar-kazinforma-dati-sobitiya-8151a0ae",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T02:00:00+00:00"
-  },
-  {
-    "id": "rssfa26f8f90fe697c0",
-    "category": "Казахстан / Новости",
-    "title": "80-летний аксакал из Уральска каждое утро пробегает 4–5 километров",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/80-letniy-aksakal-uralska-kajdoe-utro-probegaet-45-615637/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T01:51:12+00:00"
-  },
-  {
-    "id": "rssd9c218a1c38fdafe",
-    "category": "Казахстан / Новости",
-    "title": "Тень отца. Взрослые казахстанцы — о папах, которые ушли, молчали, пугали или умерли",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/article/ten-ottsa-vzroslyie-kazahstantsyi-papah-kotoryie-ushli-4873/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T01:42:00+00:00"
-  },
-  {
-    "id": "rss7d45cc8ec161737f",
-    "category": "Казахстан / Новости",
-    "title": "Президент Ирана ответил на угрозу морской блокады США",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/world_news/prezident-irana-otvetil-na-ugrozu-morskoy-blokadyi-ssha-615635/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T01:31:44+00:00"
-  },
-  {
-    "id": "rssa2743397218fb0b3",
-    "category": "Казахстан / Новости",
-    "title": "06:30, 21 Декабря 2026 Казгидромет предупредил о риске загрязнения воздуха в двух городах",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/kazgidromet-predupredil-o-riske-zagryaznenii-vozduha-v-dvuh-gorodah-d2882c86",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T01:30:00+00:00"
-  },
-  {
-    "id": "rss3d450a5b8e03d5f2",
-    "category": "Казахстан / Новости",
-    "title": "Заказы с Pinduoduo, Temu и AliExpress будут оформлять по-новому: что изменится с 1 января",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/zakazyi-pinduoduo-temu-aliexpress-budut-oformlyat-po-novomu-615541/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T01:11:00+00:00"
-  },
-  {
-    "id": "rssf5514c786f2f81e4",
-    "category": "Казахстан / Новости",
-    "title": "05:58, 21 Декабря 2026 Испытания вакцины против Эболы в ДР Конго охватили более 755 человек",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/ispitaniya-vaktsini-protiv-eboli-v-dr-kongo-ohvatili-bolee-755-chelovek-2f7ba790",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T00:58:00+00:00"
-  },
-  {
-    "id": "rss5a9562da0f8026fc",
-    "category": "Казахстан / Новости",
-    "title": "В ожидании солнца. Как казахи и другие народы ЦА встречали самую длинную ночь года",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/article/ojidanii-solntsa-kazahi-drugie-narodyi-tsa-vstrechali-samuyu-4870/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T00:54:00+00:00"
-  },
-  {
-    "id": "rss51730547a6d9d5fe",
-    "category": "Казахстан / Новости",
-    "title": "05:23, 21 Декабря 2026 Один анализ крови поможет выявлять десятки видов рака в США",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/odin-analiz-krovi-pomozhet-viyavlyat-desyatki-vidov-raka-v-ssha-0f1294d9",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T00:23:00+00:00"
-  },
-  {
-    "id": "rss5e969aadd368b5ff",
-    "category": "Казахстан / Новости",
-    "title": "Гороскоп на сегодня: кому пора начинать новую главу, кому - отпустить старое",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/horoscopes/goroskop-segodnya-komu-pora-nachinat-novuyu-glavu-komu-615636/",
-    "date": "21.12.2026",
-    "published_at": "2026-12-21T00:05:00+00:00"
-  },
-  {
-    "id": "rss764bf03634a6a61b",
-    "category": "Казахстан / Новости",
-    "title": "04:53, 21 Декабря 2026 Иран официально запретил продажу и распространение GTA VI",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/iran-zapretil-vipusk-i-rasprostranenie-gta-vi-f71f07b1",
-    "date": "20.12.2026",
-    "published_at": "2026-12-20T23:53:00+00:00"
   }
 ]
