@@ -1,5 +1,85 @@
 [
   {
+    "id": "rss408e85e65caabee9",
+    "category": "Казахстан / Новости",
+    "title": "08:00, 31 Декабря 2026 Политические реформы, масштабные проекты и мировые достижения — итоги 2026 года в Казахстане",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/politicheskie-reformi-masshtabnie-proektiimirovie-dostizheniya-itogi-2026-goda-v-dd238250",
+    "date": "31.12.2026",
+    "published_at": "2026-12-31T03:00:00+00:00"
+  },
+  {
+    "id": "rssb7e75307b4b62bb0",
+    "category": "Казахстан / Новости",
+    "title": "07:46, 31 Декабря 2026 Абиба Абужакынова назвала главную цель на 2027 год",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/abiba-abuzhakinova-nazvala-glavnuyu-tsel-na-2027-god-f04ab1bf",
+    "date": "31.12.2026",
+    "published_at": "2026-12-31T02:46:00+00:00"
+  },
+  {
+    "id": "rss388f19faf027137a",
+    "category": "Казахстан / Новости",
+    "title": "07:00, 31 Декабря 2026 31 декабря. Календарь Казинформа «Даты. События»",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/31-dekabrya-kalendar-kazinforma-dati-sobitiya-399967da",
+    "date": "31.12.2026",
+    "published_at": "2026-12-31T02:00:00+00:00"
+  },
+  {
+    "id": "rss27a9b750bd7dde92",
+    "category": "Казахстан / Новости",
+    "title": "06:30, 31 Декабря 2026 Загрязнение воздуха ожидается 31 декабря в Астане, Алматы и еще пяти городах",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/zagryaznenie-vozduha-ozhidaetsya-31-dekabrya-v-astane-almati-i-eshe-pyati-goroda-6c1e5e7c",
+    "date": "31.12.2026",
+    "published_at": "2026-12-31T01:30:00+00:00"
+  },
+  {
+    "id": "rssda2f337e43a815d0",
+    "category": "Казахстан / Новости",
+    "title": "05:57, 31 Декабря 2026 От Artemis III до затмения: какие космические события ждут мир в 2027 году",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/ot-artemis-iii-do-zatmeniya-kakie-kosmicheskie-sobitiya-zhdut-mir-v-2027-godu-e81d5fd8",
+    "date": "31.12.2026",
+    "published_at": "2026-12-31T00:57:00+00:00"
+  },
+  {
+    "id": "rss8f7d389e1688682b",
+    "category": "Казахстан / Новости",
+    "title": "05:12, 31 Декабря 2026 Антониу Гутерриш покинул штаб-квартиру ООН",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/antoniu-guterrish-pokinul-shtab-kvartiru-oon-0a76e5ed",
+    "date": "31.12.2026",
+    "published_at": "2026-12-31T00:12:00+00:00"
+  },
+  {
+    "id": "rss9bdfe87feedbf61d",
+    "category": "Казахстан / Новости",
+    "title": "04:34, 31 Декабря 2026 «Дюна 3» выйдет в Китае 31 декабря после споров вокруг Далай-ламы",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/dyuna-3-viydet-v-kitae-31-dekabrya-posle-sporov-vokrug-dalay-lami-2ff12de8",
+    "date": "30.12.2026",
+    "published_at": "2026-12-30T23:34:00+00:00"
+  },
+  {
+    "id": "rssb2e1fc637f56ca75",
+    "category": "Казахстан / Новости",
+    "title": "03:58, 31 Декабря 2026 Какие страны Европы введут ограничения на соцсети для детей в 2027 году",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/kakie-strani-evropi-vvedut-ogranicheniya-na-sotsseti-dlya-detey-v-2027-godu-7220d900",
+    "date": "30.12.2026",
+    "published_at": "2026-12-30T22:58:00+00:00"
+  },
+  {
     "id": "rss0b6d3ca26f880b56",
     "category": "Казахстан / Новости",
     "title": "03:21, 31 Декабря 2026 Инженеры SpaceX тайно обучали Grok Илона Маска с помощью Claude",
@@ -9908,135 +9988,5 @@
     "url": "https://tengrinews.kz/world_news/husityi-atakovali-npz-elektrostantsiyu-stolitse-saudovskoy-615924/",
     "date": "24.12.2026",
     "published_at": "2026-12-24T03:21:38+00:00"
-  },
-  {
-    "id": "rss5a9cc16cc05f95a1",
-    "category": "Казахстан / Новости",
-    "title": "Опубликован рейтинг самых надежных автомобильных марок в 2027 году",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/autonews/opublikovan-reyting-samyih-nadejnyih-avtomobilnyih-marok-615923/",
-    "date": "24.12.2026",
-    "published_at": "2026-12-24T03:02:36+00:00"
-  },
-  {
-    "id": "rss84f82a8ae5dca34f",
-    "category": "Казахстан / Новости",
-    "title": "Сколько метров нужно машине для остановки зимой: тормозной путь на снегу и гололёде",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/tengriautouseful/skolko-metrov-nujno-mashine-ostanovki-zimoy-tormoznoy-put-615857/",
-    "date": "24.12.2026",
-    "published_at": "2026-12-24T03:02:00+00:00"
-  },
-  {
-    "id": "rss8f0b73affb044ffe",
-    "category": "Казахстан / Новости",
-    "title": "“Сниму квартиру для себя, семи енотов и собаки“. Необычные запросы новогодней аренды",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/tengri-home/article/snimu-kvartiru-sebya-semi-enotov-sobaki-neobyichnyie-4881/",
-    "date": "24.12.2026",
-    "published_at": "2026-12-24T02:34:00+00:00"
-  },
-  {
-    "id": "rss3ad9c5406c19dca4",
-    "category": "Казахстан / Новости",
-    "title": "В Атырауской области официально подтвердили нападение волков",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/atyirauskoy-oblasti-ofitsialno-podtverdili-napadenie-volkov-615922/",
-    "date": "24.12.2026",
-    "published_at": "2026-12-24T01:52:01+00:00"
-  },
-  {
-    "id": "rsscef50edab460c0e4",
-    "category": "Казахстан / Новости",
-    "title": "Земли Болата Назарбаева возвращают государству: что удалось отсудить у наследников",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/zemli-bolata-nazarbaeva-vozvraschayut-gosudarstvu-udalos-614201/",
-    "date": "24.12.2026",
-    "published_at": "2026-12-24T01:36:00+00:00"
-  },
-  {
-    "id": "rssf2c18b58da791ab9",
-    "category": "Казахстан / Новости",
-    "title": "“А“ — АЭС, “Ч“ — чемоданы с долларами и другие буквы. Алфавит главных событий Казахстана — 2026",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/article/a-aes-ch-chemodanyi-dollarami-drugie-bukvyi-alfavit-4851/",
-    "date": "24.12.2026",
-    "published_at": "2026-12-24T01:10:00+00:00"
-  },
-  {
-    "id": "rss098a0e1910752a83",
-    "category": "Казахстан / Новости",
-    "title": "Гороскоп на сегодня: кому звезды готовят денежный сюрприз, а кому — важное решение",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/horoscopes/goroskop-segodnya-komu-zvezdyi-gotovyat-denejnyiy-syurpriz-615917/",
-    "date": "24.12.2026",
-    "published_at": "2026-12-24T00:54:00+00:00"
-  },
-  {
-    "id": "rsscfb874b28c81cbf4",
-    "category": "Казахстан / Новости",
-    "title": "05:32, 24 Декабря 2026 Данные около 210 сотрудников консульского центра Южной Кореи попали в руки хакеров",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/dannie-okolo-210-sotrudnikov-konsulskogo-tsentra-yuzhnoy-korei-popali-v-ruki-hak-b6365ed0",
-    "date": "24.12.2026",
-    "published_at": "2026-12-24T00:32:00+00:00"
-  },
-  {
-    "id": "rss9a40dbc99de19e9b",
-    "category": "Казахстан / Новости",
-    "title": "Премьер-министр Грузии обвинил Евросоюз в развале Украины",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/world_news/premer-ministr-gruzii-obvinil-evrosoyuz-v-razvale-ukrainyi-615921/",
-    "date": "24.12.2026",
-    "published_at": "2026-12-24T00:25:00+00:00"
-  },
-  {
-    "id": "rss120d817e84ff8478",
-    "category": "Казахстан / Новости",
-    "title": "04:55, 24 Декабря 2026 Три человека погибли при пожаре в доме престарелых в Италии",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/tri-cheloveka-pogibli-pripozhare-vdome-prestarelih-vitalii-d70988ba",
-    "date": "23.12.2026",
-    "published_at": "2026-12-23T23:55:00+00:00"
-  },
-  {
-    "id": "rssff520dac16312556",
-    "category": "Казахстан / Новости",
-    "title": "04:31, 24 Декабря 2026 Не менее 31 человека погибли при сходе селя в Перу",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/nemenee-31-cheloveka-pogibli-prishode-selya-vperu-cd671a05",
-    "date": "23.12.2026",
-    "published_at": "2026-12-23T23:31:00+00:00"
-  },
-  {
-    "id": "rssbf479992985c0ace",
-    "category": "Казахстан / Новости",
-    "title": "В Алматы пропали без вести две местные жительницы",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/v-almatyi-propali-bez-vesti-dve-mestnyie-jitelnitsyi-615920/",
-    "date": "23.12.2026",
-    "published_at": "2026-12-23T23:30:15+00:00"
-  },
-  {
-    "id": "rss5d7e6a0907a0ff20",
-    "category": "Казахстан / Новости",
-    "title": "03:58, 24 Декабря 2026 Грузовик протаранил машины перед пешеходным переходом в Шымкенте",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/gruzovik-protaranil-mashini-pered-peshehodnim-perehodom-vshimkente-19b6b361",
-    "date": "23.12.2026",
-    "published_at": "2026-12-23T22:58:00+00:00"
   }
 ]
