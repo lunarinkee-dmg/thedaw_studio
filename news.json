@@ -1,5 +1,115 @@
 [
   {
+    "id": "rssfc77d6ef666920a2",
+    "category": "Казахстан / Новости",
+    "title": "США и Израиль возобновили войну и нанесли новые удары по Ирану",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/world_news/ssha-izrail-vozobnovili-voynu-nanesli-novyie-udaryi-iranu-616515/",
+    "date": "02.01.2027",
+    "published_at": "2027-01-02T02:03:10+00:00"
+  },
+  {
+    "id": "rss0cf735116488ae40",
+    "category": "Казахстан / Новости",
+    "title": "07:00, 02 Января 2027 2 января. Календарь Казинформа «Даты. События»",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/2yanvarya-kalendar-kazinforma-dati-sobitiya-c948cfba",
+    "date": "02.01.2027",
+    "published_at": "2027-01-02T02:00:00+00:00"
+  },
+  {
+    "id": "rssc83845778a8e4965",
+    "category": "Казахстан / Новости",
+    "title": "В Казахстане вдвое увеличат популяцию исчезнувших в дикой природе лошадей Пржевальского",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Tengrinews",
+    "url": "https://tengrinews.kz/kazakhstan_news/kazahstane-vdvoe-uvelichat-populyatsiyu-ischeznuvshih-dikoy-616514/",
+    "date": "02.01.2027",
+    "published_at": "2027-01-02T01:50:32+00:00"
+  },
+  {
+    "id": "rssb070c39900debcbf",
+    "category": "Казахстан / Новости",
+    "title": "06:30, 02 Января 2027 Метеоусловия могут повлиять на качество воздуха в 11 городах Казахстана",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/meteousloviya-mogut-povliyat-na-kachestvo-vozduha-v-11-gorodah-kazahstana-4d6e584d",
+    "date": "02.01.2027",
+    "published_at": "2027-01-02T01:30:00+00:00"
+  },
+  {
+    "id": "rsscd33b4c58a5a5fcf",
+    "category": "Казахстан / Новости",
+    "title": "05:50, 02 Января 2027 В Польше появилось 12 новых городов",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/v-polshe-poyavilos-12-novih-gorodov-da7671af",
+    "date": "02.01.2027",
+    "published_at": "2027-01-02T00:50:00+00:00"
+  },
+  {
+    "id": "rss90d314b7e76924e0",
+    "category": "Казахстан / Новости",
+    "title": "05:29, 02 Января 2027 Шри-Ланка намерена создать цифровой архив национальных музейных коллекций",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/shri-lanka-namerena-sozdat-tsifrovoy-arhiv-natsionalnih-muzeynih-kollektsiy-8efe53ca",
+    "date": "02.01.2027",
+    "published_at": "2027-01-02T00:29:00+00:00"
+  },
+  {
+    "id": "rssb751df62a34dc529",
+    "category": "Казахстан / Новости",
+    "title": "04:56, 02 Января 2027 Оранжевый уровень погодной опасности объявлен в 57 департаментах Франции",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/oranzheviy-uroven-pogodnoy-opasnosti-obyavlen-v-57-departamentah-frantsii-4f546d20",
+    "date": "01.01.2027",
+    "published_at": "2027-01-01T23:56:00+00:00"
+  },
+  {
+    "id": "rss6a35ea63a2a9127f",
+    "category": "Казахстан / Новости",
+    "title": "04:32, 02 Января 2027 Команда из четырех человек создала новую ИИ-модель за 60 дней",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/komanda-izchetireh-chelovek-sozdala-novuyu-ii-model-za60-dney-dfb62168",
+    "date": "01.01.2027",
+    "published_at": "2027-01-01T23:32:00+00:00"
+  },
+  {
+    "id": "rss1764f6e2a77728d3",
+    "category": "Казахстан / Новости",
+    "title": "03:58, 02 Января 2027 Вьетнам намерен освоить собственные технологии для высокоскоростных железных дорог",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/vetnam-nameren-osvoit-sobstvennie-tehnologii-dlya-visokoskorostnih-zheleznih-dor-3b58bebb",
+    "date": "01.01.2027",
+    "published_at": "2027-01-01T22:58:00+00:00"
+  },
+  {
+    "id": "rssee6683aea8d772a4",
+    "category": "Казахстан / Новости",
+    "title": "03:35, 02 Января 2027 Социальные сети начали проверять возраст пользователей в Малайзии",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/sotsialnie-seti-nachali-proveryat-vozrast-polzovateley-v-malayzii-bbbd557a",
+    "date": "01.01.2027",
+    "published_at": "2027-01-01T22:35:00+00:00"
+  },
+  {
+    "id": "rsse358125215e1c272",
+    "category": "Казахстан / Новости",
+    "title": "03:00, 02 Января 2027 Земля максимально приблизится к Солнцу 3 января",
+    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
+    "source": "Kazinform",
+    "url": "https://www.inform.kz/ru/zemlya-maksimalno-priblizitsya-k-solntsu-3-yanvarya-6d6f9915",
+    "date": "01.01.2027",
+    "published_at": "2027-01-01T22:00:00+00:00"
+  },
+  {
     "id": "rss76c9cbb06619628c",
     "category": "Казахстан / Новости",
     "title": "02:16, 02 Января 2027 Казахстанцы теперь могут проверять регистрацию товаров в новом реестре ЕАЭС",
@@ -8888,145 +8998,5 @@
     "url": "https://www.inform.kz/ru/bitkoin-preodolel-otmetku-v-50-tisyach-dollarov-na-fone-vosstanovleniya-rinka-2e1718cf",
     "date": "26.12.2026",
     "published_at": "2026-12-26T02:34:00+00:00"
-  },
-  {
-    "id": "rss5b8e27375b781c1a",
-    "category": "Казахстан / Новости",
-    "title": "07:00, 26 Декабря 2026 26 декабря. Календарь Казинформа «Даты. События»",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/26dekabrya-kalendar-kazinforma-dati-sobitiya-5f8fad48",
-    "date": "26.12.2026",
-    "published_at": "2026-12-26T02:00:00+00:00"
-  },
-  {
-    "id": "rss6a2c4c57c4a533e9",
-    "category": "Казахстан / Новости",
-    "title": "В какой стране у людей больше свободного времени — рейтинг",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/curious/v-kakoy-strane-u-lyudey-bolshe-svobodnogo-vremeni-reyting-616089/",
-    "date": "26.12.2026",
-    "published_at": "2026-12-26T01:46:00+00:00"
-  },
-  {
-    "id": "rssc5339874adf18917",
-    "category": "Казахстан / Новости",
-    "title": "06:30, 26 Декабря 2026 В каких городах Казахстана ожидаются неблагоприятные метеоусловия",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/v-kakih-gorodah-kazahstana-ozhidayutsya-neblagopriyatnie-meteousloviya-b7d1ecb2",
-    "date": "26.12.2026",
-    "published_at": "2026-12-26T01:30:00+00:00"
-  },
-  {
-    "id": "rssedb37ad993fbffb1",
-    "category": "Казахстан / Новости",
-    "title": "05:59, 26 Декабря 2026 Мощные снегопады спровоцировали сход лавин в Австрии",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/moshnie-snegopadi-sprovotsirovali-shod-lavin-v-avstrii-90b3b04c",
-    "date": "26.12.2026",
-    "published_at": "2026-12-26T00:59:00+00:00"
-  },
-  {
-    "id": "rss95aba864fa3646b2",
-    "category": "Казахстан / Новости",
-    "title": "Мороз и туман: какой будет погода в Казахстане 26 декабря",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/kazakhstan_news/moroz-i-tuman-kakoy-budet-pogoda-v-kazahstane-26-dekabrya-616082/",
-    "date": "26.12.2026",
-    "published_at": "2026-12-26T00:48:00+00:00"
-  },
-  {
-    "id": "rss9ba98a3554c84272",
-    "category": "Казахстан / Новости",
-    "title": "Гороскоп на сегодня: кто получит неожиданный шанс, а кому придется пересмотреть планы на Новый год",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/horoscopes/goroskop-segodnya-poluchit-neojidannyiy-shans-komu-pridetsya-616092/",
-    "date": "26.12.2026",
-    "published_at": "2026-12-26T00:39:00+00:00"
-  },
-  {
-    "id": "rss8b9efc3266af3485",
-    "category": "Казахстан / Новости",
-    "title": "05:38, 26 Декабря 2026 В Индии произошел взрыв на нелегальной шахте: есть погибшие",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/vzriv-proizoshlel-na-nelegalnoy-ugolnoy-shahte-v-indii-pogibli-pyatero-18096633",
-    "date": "26.12.2026",
-    "published_at": "2026-12-26T00:38:00+00:00"
-  },
-  {
-    "id": "rssbd6d29c67c86721f",
-    "category": "Казахстан / Новости",
-    "title": "04:56, 26 Декабря 2026 Северная Корея открыла горнолыжный курорт недалеко от границы с Китаем",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/noviy-gornolizhniy-kurort-otkrili-v-severnoy-koree-d7288019",
-    "date": "25.12.2026",
-    "published_at": "2026-12-25T23:56:00+00:00"
-  },
-  {
-    "id": "rss129014c8069afc27",
-    "category": "Казахстан / Новости",
-    "title": "Поколение Z выбирает компакт-диски: в США неожиданно выросли их продажи",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/curious/pokolenie-z-vyibiraet-kompakt-diski-ssha-neojidanno-vyirosli-616088/",
-    "date": "25.12.2026",
-    "published_at": "2026-12-25T23:50:00+00:00"
-  },
-  {
-    "id": "rss32c2dbc488534e6e",
-    "category": "Казахстан / Новости",
-    "title": "04:30, 26 Декабря 2026 Землетрясение магнитудой 5,5 зафиксировали в Индонезии",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/zemletryasenie-magnitudoy-55-zafiksirovali-v-indonezii-5d6504e8",
-    "date": "25.12.2026",
-    "published_at": "2026-12-25T23:30:00+00:00"
-  },
-  {
-    "id": "rss33488ef29745a5f6",
-    "category": "Казахстан / Новости",
-    "title": "“Технологии не должны затмить свет человечности“ — король Великобритании",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/world_news/tehnologii-doljnyi-zatmit-svet-chelovechnosti-korol-616091/",
-    "date": "25.12.2026",
-    "published_at": "2026-12-25T22:58:00+00:00"
-  },
-  {
-    "id": "rssf51a97342e9a7755",
-    "category": "Казахстан / Новости",
-    "title": "03:51, 26 Декабря 2026 Пассажирский автобус и два грузовых автомобиля столкнулись в Гане",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/passazhirskiy-avtobus-i-dva-gruzovih-avtomobilya-stolknulis-v-gane-c7242335",
-    "date": "25.12.2026",
-    "published_at": "2026-12-25T22:51:00+00:00"
-  },
-  {
-    "id": "rssf36f6f9fa2078229",
-    "category": "Казахстан / Новости",
-    "title": "03:14, 26 Декабря 2026 Мощный шторм обрушился на восток Канады",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Kazinform",
-    "url": "https://www.inform.kz/ru/moshniy-shtorm-obrushilsya-na-vostok-kanadi-ce2bd047",
-    "date": "25.12.2026",
-    "published_at": "2026-12-25T22:14:00+00:00"
-  },
-  {
-    "id": "rss7db0a877aa9cc266",
-    "category": "Казахстан / Новости",
-    "title": "Узбекистан отменит утильсбор на электромобили и гибриды до 2029 года",
-    "summary": "Откройте первоисточник, чтобы прочитать подробности.",
-    "source": "Tengrinews",
-    "url": "https://tengrinews.kz/sng/uzbekistan-otmenit-utilsbor-elektromobili-gibridyi-2029-goda-616090/",
-    "date": "25.12.2026",
-    "published_at": "2026-12-25T22:06:00+00:00"
   }
 ]
